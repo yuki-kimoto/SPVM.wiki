@@ -51,3 +51,7 @@ spvmdist --native c --resource --name="Yuki Kimoto" --mail="kimoto.yuki@gmail.co
 # Resource native C++
 spvmdist --native c++ --resource --name="Yuki Kimoto" --mail="kimoto.yuki@gmail.com" Foo
 ```
+
+## MSYS2
+
+Package: [mingw-w64-x86_64-perl](https://packages.msys2.org/package/mingw-w64-x86_64-perl?repo=mingw64)
