@@ -54,4 +54,17 @@ spvmdist --native c++ --resource --name="Yuki Kimoto" --mail="kimoto.yuki@gmail.
 
 ## MSYS2
 
+Building pure MinGW 64bit environment for Perl.
+
 Package: [mingw-w64-x86_64-perl](https://packages.msys2.org/package/mingw-w64-x86_64-perl?repo=mingw64)
+
+```
+# perl
+packman -S mingw-w64-x86_64-perl
+
+# gcc
+gcc --version
+
+# make
+mingw32-make
+```
