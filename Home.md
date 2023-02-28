@@ -56,15 +56,29 @@ spvmdist --native c++ --resource --name="Yuki Kimoto" --mail="kimoto.yuki@gmail.
 
 Building pure MinGW 64bit environment for Perl.
 
-Package: [mingw-w64-x86_64-perl](https://packages.msys2.org/package/mingw-w64-x86_64-perl?repo=mingw64)
+### gcc
+
+Run `MSYS2 MinGW 64bit` (Not `MSYS2 MSYS`). By this, `gcc` command uses  `/mingw64/bin/gcc`
 
 ```
-# perl
-packman -S mingw-w64-x86_64-perl
+gcc
+```
 
-# gcc
-gcc --version
+### make
 
-# make
+Use `mingw32-make` instead of `make`
+
+```
 mingw32-make
 ```
+
+### perl
+
+Install `mingw-w64-x86_64-perl`. By this, `perl` command uses `/mingw64/bin/perl`.
+
+```
+packman -S mingw-w64-x86_64-perl
+
+perl -v
+```
+
