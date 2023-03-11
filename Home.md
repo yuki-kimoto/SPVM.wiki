@@ -62,6 +62,8 @@ Run `MSYS2 MinGW 64bit` (Not `MSYS2 MSYS`). By this, `gcc` command uses  `/mingw
 
 ```
 gcc
+
+which gcc
 ```
 
 ### make
