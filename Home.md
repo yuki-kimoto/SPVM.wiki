@@ -102,4 +102,11 @@ Enable paste
 set mouse-=a
 ```
 
+### cpanm
+
+```
+cpan App::cpanminus
+```
+
+
 From <a href="https://github.com/mintty/mintty/issues/849">Copy and Paste from Vim</a>
