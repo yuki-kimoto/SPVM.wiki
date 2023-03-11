@@ -77,7 +77,7 @@ mingw32-make
 Install `mingw-w64-x86_64-perl`. By this, `perl` command uses `/mingw64/bin/perl`.
 
 ```
-packman -S mingw-w64-x86_64-perl
+pacman -S mingw-w64-x86_64-perl
 
 perl -v
 ```
