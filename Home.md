@@ -72,7 +72,7 @@ Use `mingw32-make` instead of `make`
 mingw32-make
 ```
 
-`.bashrc`
+`vim ~/.bashrc`
 
 ```
 alias make='mingw32-make'
@@ -86,5 +86,18 @@ Install `mingw-w64-x86_64-perl`. By this, `perl` command uses `/mingw64/bin/perl
 pacman -S mingw-w64-x86_64-perl
 
 perl -v
+
+which perl
 ```
 
+### vim
+
+Enable paste
+
+`vim ~/.vimrc`
+
+```
+set mouse-=a
+```
+
+From <a href="https://github.com/mintty/mintty/issues/849">Copy and Paste from Vim</a>
