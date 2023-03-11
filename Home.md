@@ -72,6 +72,12 @@ Use `mingw32-make` instead of `make`
 mingw32-make
 ```
 
+`.bashrc`
+
+```
+alias make='mingw32-make'
+```
+
 ### perl
 
 Install `mingw-w64-x86_64-perl`. By this, `perl` command uses `/mingw64/bin/perl`.
