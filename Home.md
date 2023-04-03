@@ -110,3 +110,26 @@ cpan App::cpanminus
 
 
 From <a href="https://github.com/mintty/mintty/issues/849">Copy and Paste from Vim</a>
+
+## How developers can maintain binary compatibility of SPVM
+
+SPVM is designed to maintain binary compatibility.
+
+Even if the SPVM language itself is upgraded, previously installed SPVM modules and applications will work correctly without experiencing segmentation faults.
+
+However, whether or not SPVM developers will actually maintain binary compatibility is pending until version 1.0.
+
+Here is how developers can maintain binary compatibility after version 1.0 is reached.
+
+### Requirement 1: Do not change the SPVM operation code implementation defined in spvm_implement.h
+
+Binary compatibility is not kept if the implementation of the SPVM operation code defined in spvm_implement.h is changed.
+
+This is because the precompiled code contains the implementation of the operation code defined in spvm_implement.h.
+
+On the other hand, implementation changes in spvm_api.c will not affect binary compatibility.
+
+### Requirement 2: Do not change the Native API order defined in spvm_native.h
+
+Binary compatibility will not be maintained if the order of Native APIs defined in spvm_native.h is changed (i.e., the IDs are changed in the documentation).
+
