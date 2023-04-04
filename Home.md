@@ -143,6 +143,8 @@ The Perl Artistic License is a great open source license, but its biggest proble
 
 Because the local variable name ($foo) has a sigil, it will not conflict with keyword names, class names, method names, or field names.
 
-When declaring a local variable, you can write it without worrying about name conflicts.
+When declaring local variables, you can write programs without worrying about name conflicts.
+
+You can write programs without worrying about name conflicts with keywords that may be added in the future.
 
 Class variable names will conflict with local variable names, but this can be conventionally avoided by using upper case for class variable names($FOO) and lower case for local variable names($foo).
