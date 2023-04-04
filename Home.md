@@ -133,3 +133,8 @@ On the other hand, implementation changes in spvm_api.c will not affect binary c
 
 Binary compatibility will not be maintained if the order of Native APIs defined in spvm_native.h is changed (i.e., the IDs are changed in the documentation).
 
+## Why was the license of SPVM changed to the MIT license?
+
+Because the MIT license is the open source license that most developers know and understand.
+
+The Perl Artistic License is a great open source license, but its biggest problem is that it is not well known outside of Perl developers.
