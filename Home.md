@@ -138,3 +138,11 @@ Binary compatibility will not be maintained if the order of Native APIs defined 
 Because the MIT license is the open source license that most developers know and understand.
 
 The Perl Artistic License is a great open source license, but its biggest problem is that it is not well known outside of Perl developers.
+
+## What is the advantage the local variable name has sigil($)?
+
+Because the local variable name ($foo) has a sigil, it will not conflict with keyword names, class names, method names, or field names.
+
+When declaring a local variable, you can write it without worrying about name conflicts.
+
+Class variable names will conflict with local variable names, but this can be conventionally avoided by using upper case for class variable names($FOO) and lower case for local variable names($foo).
