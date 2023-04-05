@@ -160,3 +160,11 @@ A string are supposed to be represented in UTF-8, which is just a sequence of by
 A Perl string is converted to a SPVM string by the `new_string` method in the `SPVM::ExchangeAPI` class.
 
 Whether the UTF-8 flag is set in the Perl string or not, the sequence of bytes stored in the PV slot of Perl's SV type is copied to the SPVM string.
+
+A SPVM string is converted to a SPVM::BlessedObject::String object when is is returned to Perl.
+
+A SPVM::BlessedObject::String has the SPVM string as it is.
+
+If you want to convert it to a Perl string with UTF-8 flag, use the `to_string` method in the `SPVM::BlessedObject::String` class or use `""` overloading, like `"$blessed_object_string"`. The `utf8::decode` function is called and the UTF-8 flag is set to the Perl string.
+
+If you want to treat it as a sequence of bytes, use the `to_bin` method in the `SPVM::BlessedObject::String` class.
