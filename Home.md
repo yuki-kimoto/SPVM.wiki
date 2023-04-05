@@ -148,3 +148,9 @@ When declaring local variables, you can write programs without worrying about na
 You can write programs without worrying about name conflicts with keywords that may be added in the future.
 
 Class variable names will conflict with local variable names, but this can be conventionally avoided by using upper case for class variable names($FOO) and lower case for local variable names($foo).
+
+## What is the character code of the SPVM string?
+
+The SPVM string are simply a sequence of bytes of the `string` type. The sequence of bytes is exactly the same as the byte[] type.
+
+A string are supposed to be represented in UTF-8, which is just a sequence of bytes.
