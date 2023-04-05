@@ -154,3 +154,9 @@ Class variable names will conflict with local variable names, but this can be co
 The SPVM string are simply a sequence of bytes of the `string` type. The sequence of bytes is exactly the same as the byte[] type.
 
 A string are supposed to be represented in UTF-8, which is just a sequence of bytes.
+
+## Please tell me about the conversion between a Perl string and a SPVM string.
+
+A Perl string is converted to a SPVM string by the `new_string` method in the `SPVM::ExchangeAPI` class.
+
+Whether the UTF-8 flag is set in the Perl string or not, the sequence of bytes stored in the PV slot of Perl's SV type is copied to the SPVM string.
