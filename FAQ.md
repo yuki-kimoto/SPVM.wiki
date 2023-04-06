@@ -2,6 +2,42 @@ SPVM FAQs.
 
 ## Backword Compatibility
 
+### Syntax and features that will probably be kept backward compatible
+
+There is currently no stated policy to keep SPVM backward compatible.
+
+If you look at Changes, you will notice that a lot of backward compatibility are broken .
+
+However, this is inconvenient. Therefore, we list the grammars and features that will probably be kept backward compatible.
+
+#### Backword Compatibility of SPVM Language
+
+##### The names of keywords and attributes:
+
+The names of the keywords and attributes are probably kept backward compatible.
+
+If new keywords are added to Perl with a different meaning, we will not use them.
+
+The reason for this is simply that our implementation was earlier, and we learned from the keywords used in the object-oriented CPAN modules and object-oriented keywords in Raku(Perl 6), and we already released <a href="https://metacpan.org/search?size=20&q=SPVM">more than 20 SPVM modules on CPAN</a>(This was written at 2023-04-06). If keywords are changed, it is a lot of work to keep up with the changes.
+
+Below are answers to your concerns.
+
+Class variables are defined by `our`, not `common field`.
+
+Fields are defined by `has`, not `field`.
+
+Field getters and setters are defined by `ro`, `wo`, or `rw`, not `redaer` or `writer`.
+
+Class methods are defined by `static method`, not `common method`.
+
+Inheritances are defined by `extends`, not `isa`.
+
+Interfaces are defined by `interface_t` not `role`.
+
+Having interfaces is declared by `interface`, not `does`.
+
+Weak references are checked using `isweak` not `is_weak`.
+
 ### How developers can keep binary compatibility of SPVM
 
 SPVM is designed to keep binary compatibility.
