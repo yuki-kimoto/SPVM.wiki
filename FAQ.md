@@ -12,9 +12,107 @@ However, this is inconvenient. Therefore, we list the grammars and features that
 
 #### Backword Compatibility of SPVM Language
 
-##### The names of keywords and attributes:
+##### The names of keywords:
 
-The names of the keywords and attributes are probably kept backward compatible.
+The following names of the keywords are probably kept backward compatible.
+
+```
+# Keywords
+alias
+allow
+as
+break
+byte
+case
+cmp
+class
+class_id
+copy
+default
+die
+divui
+divul
+double
+dump
+elsif
+else
+enum
+eq
+error
+error_code
+eval
+extends
+for
+float
+false
+gt
+ge
+has
+has_impl
+if
+isa
+isweak
+is_type
+is_read_only
+interface
+int
+interface_t
+last
+length
+lt
+le
+long
+make_read_only
+my
+mulnum_t
+method
+mutable
+native
+ne
+next
+new
+new_string_len
+of
+our
+object
+print
+private
+protected
+public
+precompile
+pointer
+ref
+refcnt
+remui
+remul
+return
+require
+required
+rw
+ro
+say
+set_error_code
+static
+switch
+string
+short
+scalar
+true
+undef
+unless
+unweaken
+use
+void
+warn
+while
+weaken
+wo
+INIT
+__END__
+__CLASS__
+__FILE__
+__LINE__
+```
 
 If new keywords are added to Perl with a different meaning, we will not use them.
 
