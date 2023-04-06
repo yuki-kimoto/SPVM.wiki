@@ -14,7 +14,7 @@ However, this is inconvenient. Therefore, we list the grammars and features that
 
 ##### The names of keywords:
 
-The following names of the keywords are probably kept backward compatible.
+The following names of the keywords are probably kept backward compatible. These are all keywords in SPVM 0.9701.
 
 ```
 # Keywords
