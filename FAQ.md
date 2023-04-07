@@ -199,3 +199,13 @@ A SPVM::BlessedObject::String has the SPVM string as it is.
 If you want to convert it to a Perl string with UTF-8 flag, use the `to_string` method in the `SPVM::BlessedObject::String` class or use `""` overloading, like `"$blessed_object_string"`. The `utf8::decode` function is called and the UTF-8 flag is set to the Perl string.
 
 If you want to treat it as a sequence of bytes, use the `to_bin` method in the `SPVM::BlessedObject::String` class.
+
+## System Calls
+
+### What are the system calls used in the SPVM distribution?
+
+In the SPVM language, the `print` operator calls a system call of stdout. The `warn` operator calls a system call of stderr.
+
+The modules contained in the <a href="https://metacpan.org/pod/SPVM">SPVM</a> distribution do not call any system calls.
+
+The methods for system calls are implemented in <a href="https://metacpan.org/pod/SPVM::Sys">SPVM::Sys</a> distribution.
