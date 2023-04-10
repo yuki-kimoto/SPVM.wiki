@@ -1,16 +1,14 @@
 Backward Compatibility.
 
-## Syntax and features that will probably be kept backward compatible
+## SPVM Language
 
-There is currently no stated policy to keep SPVM backward compatible.
+There is currently no stated policy to keep the backward compatibility of the SPVM language.
 
 If you look at Changes, you will notice that a lot of backward compatibility are broken .
 
 However, this is inconvenient. Therefore, we list the grammars and features that will probably be kept backward compatible.
 
-### Backword Compatibility of SPVM Language
-
-#### The names of keywords:
+### The names of keywords:
 
 The following names of the keywords are probably kept backward compatible. These are all keywords in SPVM 0.9701.
 
@@ -134,7 +132,9 @@ Having interfaces is declared by `interface`, not `does`.
 
 Weak references are checked using `isweak` not `is_weak`.
 
-## How developers can keep binary compatibility of SPVM
+## Binary Compatibility
+
+### How developers can keep binary compatibility of SPVM
 
 SPVM is designed to keep binary compatibility.
 
