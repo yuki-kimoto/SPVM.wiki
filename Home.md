@@ -1,4 +1,4 @@
 
-- [[Utilities]]
+- [[CI]]
 - [[Environment]]
-- [[SPVM FAQ|FAQ]]
+- [[FAQ]]
