@@ -132,6 +132,13 @@ Having interfaces is declared by `interface`, not `does`.
 
 Weak references are checked using `isweak` not `is_weak`.
 
+## SPVM::Builder
+
+### SPVM::Builder::Util::API
+
+- create_make_rule_native (Maybe Stable)
+- create_make_rule_precompile (Maybe Stable)
+
 ## Binary Compatibility
 
 ### How developers can keep binary compatibility of SPVM
