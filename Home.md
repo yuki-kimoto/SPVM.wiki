@@ -1,11 +1,4 @@
-## Utilities
 
-[[Utilities]]
-
-## Environment
-
-[[Environment]]
-
-## FAQ
-
-[[SPVM FAQ|FAQ]]
+- [[Utilities]]
+- [[Environment]]
+- [[SPVM FAQ|FAQ]]
