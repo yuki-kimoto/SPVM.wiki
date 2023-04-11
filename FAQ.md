@@ -57,3 +57,18 @@ In the SPVM language, the `print` operator calls a system call of stdout. The `w
 The modules contained in the <a href="https://metacpan.org/pod/SPVM">SPVM</a> distribution do not call any system calls.
 
 The methods for system calls are implemented in <a href="https://metacpan.org/pod/SPVM::Sys">SPVM::Sys</a> distribution.
+
+## Modules
+
+### How is the term "module" used in SPVM?
+
+The term "module" is used for the collection of files that compose a class.
+
+Math Module example:
+
+```
+lib/SPVM/Math.spvm
+lib/SPVM/Math.pm
+lib/SPVM/Math.config
+lib/SPVM/Math.c
+```
