@@ -72,3 +72,13 @@ lib/SPVM/Math.pm
 lib/SPVM/Math.config
 lib/SPVM/Math.c
 ```
+
+## Purpose
+
+### What is the abbreviation for SPVM?
+
+Static Perl Virtual Machine.
+
+### What is the purpose of SPVM?
+
+ SPVM provides fast calculation, fast array operations, easy C/C++ binding, and creating executable files.
