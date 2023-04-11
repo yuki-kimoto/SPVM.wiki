@@ -28,6 +28,108 @@ Binary compatibility is kept in upgrading unlike Perl in this point.
 
 SPVM has a Native API for operating SPVM in cooperation with C language. In the C language level, SPVM has a way to keep the backward compatibility when upgrading.
 
+## Usage
+
+### Loading Class
+
+If you load SVPM class from Perl, use the following syntax.
+
+```
+  use SPVM 'Foo';
+```
+
+Suppose the following SPVM/Foo.spvm is placed on a class search path.
+
+```
+  # SPVM/Foo.spvm
+  class Foo {
+    static method sum : int ($x1 : int, $x2 : int) {
+      return $x1 + $x2;
+    }
+  }
+```
+
+If you load SPVM Foo::Bar class, do the following.
+
+```
+  use SPVM 'Foo::Bar';
+```
+
+Suppose the following SPVM/Foo/Bar.spvm is placed on a class search path.
+
+```
+  # SPVM/Foo/Bar.spvm
+  class Foo::Bar {
+    static method sum : int ($x1 : int, $x2 : int) {
+      return $x1 + $x2;
+    }
+  }
+```
+
+use SPVM CLASS_NAME compile the SPVM class and the required classes.
+
+Note that at this point a SPVM runtime has not yet been created.
+
+A default SPVM runtime is created the first time you call a method of SPVM class or call a function or method of the Exchange API.
+
+### Class Method Call
+
+Let's call SPVM class method from Perl.
+
+```
+  use SPVM 'Foo';
+
+  my $total = SPVM::Foo->sum(1, 2);
+```
+
+The definition of Foo class is the following.
+
+```
+  # SPVM/Foo.spvm
+  class Foo {
+    static method sum : int ($x1 : int, $x2 : int) {
+      return $x1 + $x2;
+    }
+  }
+```
+
+If the number of arguments does not match the number of arguments of the SPVM method, an exception occurs.
+
+The Perl values of the arguments are converted to the SPVM values by the rule of argument convertion.
+
+If the type is non-conforming, an exception occurs.
+
+The SPVM return value is converted to a Perl return value by the rule of return value convertion.
+
+The SPVM exception is converted to a Perl exception.
+
+### Instance Method Call
+
+Let's call SPVM instance method from Perl.
+
+```
+  use SPVM 'Foo';
+
+  my $foo = SPVM::Foo->new;
+
+  my $total = $foo->sum(1, 2);
+```
+
+The definition of Foo class is the following.
+
+```
+  # SPVM/Foo.spvm
+  class Foo {
+    static method new : Foo () {
+      return new Foo;
+    }
+
+    method sum : int ($x1 : int, $x2 : int) (
+      return $x1 + $x2;
+    }
+  }
+```
+
 # SPVM Getting Started
 
 Let's take SPVM for the first time. Then, let's improve the performance of the SPVM code.
