@@ -1,4 +1,4 @@
-A tutorial on complex numbers in SPVM.
+Complex numbers in SPVM are described.
 
 ## Complex Types
 
@@ -98,7 +98,7 @@ my $z_scamul = Math->cscamul(3, $z2);
 my $z_div = Math->cdiv($z1, $z2);
 ```
 
-## Trigonometric functions
+## Trigonometric Functions
 
 These are trigonometric functions.
 
@@ -138,9 +138,9 @@ my $z_tan = Math->ctan($z);
 
 ## Complex Array
 
-SPVM Array of Complex has values arranged in contiguous memory areas.
+An array of complex numbers with contiguous memory areas can be created.
 
-### Complex\_2f\[\]
+float complex array:
 
 ```
 use Complex_2f;
@@ -154,7 +154,7 @@ for (my $i = 0; $i < @$zs; $i++) {
 }
 ```
 
-### Complex\_2d
+double complex array:
 
 ```
 use Complex_2d;
@@ -180,6 +180,5 @@ my $z2 = {re => 7.5, im => 2.5};
 
 # method calc_complex : Complex_2d ($z1 : Complex_2d, $z2 : Complex_2d);
 my $z_ret = SPVM::MyComplex->calc_complex($z1, $z2);
-
 ```
 
