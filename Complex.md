@@ -61,13 +61,13 @@ my $z2 = Math->complexf(2.5f, 2.7f);
 # Addition
 my $z_add = Math->caddf($z1, $z2);
 
-# Subtract
+# Subtraction
 my $z_method = Math->csubf($z1, $z2);
 
-# Multiply
+# Multiplication
 my $z_mul = Math->cmulf($z1, $z2);
 
-# Scalar Multiply
+# Scalar Product
 my $z_scamul = Math->cscamulf(3, $z2);
 
 # Division
@@ -85,13 +85,13 @@ my $z2 = Math->complex(2.5, 2.7);
 # Addition
 my $z_add = Math->cadd($z1, $z2);
 
-# Subtract
+# Subtraction
 my $z_method = Math->csub($z1, $z2);
 
-# Multiply
+# Multiplication
 my $z_mul = Math->cmul($z1, $z2);
 
-# Scalar Multiply
+# Scalar Product
 my $z_scamul = Math->cscamul(3, $z2);
 
 # Division
@@ -100,11 +100,9 @@ my $z_div = Math->cdiv($z1, $z2);
 
 ## Trigonometric functions
 
-Trigonometric functions.
+These are trigonometric functions.
 
-### float Trigonometric functions
-
-float Trigonometric functions.
+float complex numbers:
 
 ```
 use Math;
@@ -121,9 +119,7 @@ my $z_cos = Math->ccosf($z);
 my $z_tan = Math->ctanf($z);
 ```
 
-### double Trigonometric functions
-
-double Trigonometric functions.
+double complex numers:
 
 ```
 use Math;
@@ -139,8 +135,6 @@ my $z_cos = Math->ccos($z);
 # Multiply
 my $z_tan = Math->ctan($z);
 ```
-
-See Math for more complex functions
 
 ## Complex Array
 
@@ -174,9 +168,9 @@ for (my $i = 0; $i < @$zs; $i++) {
 }
 ```
 
-## Call complex function from Perl
+## Passing Complex Numbers from Perl
 
-Calls complex function from Perl. Argument is passed and return value is return.
+Hash references are used to pass complex numbers to SPVM from Perl, 
 
 ```
 use SPVM 'MyComplex';
@@ -184,8 +178,8 @@ use SPVM 'MyComplex';
 my $z1 = {re => 1.7, im => 2.7};
 my $z2 = {re => 7.5, im => 2.5};
 
-my $z_ret = SPVM::MyComplex->complex_call_from_perl($z1, $z2);
+# method calc_complex : Complex_2d ($z1 : Complex_2d, $z2 : Complex_2d);
+my $z_ret = SPVM::MyComplex->calc_complex($z1, $z2);
 
-print "($z_ret->{re}, $z_ret->{im})\n";
 ```
 
