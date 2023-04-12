@@ -139,6 +139,11 @@ Weak references are checked using `isweak` not `is_weak`.
 - create_make_rule_native (Maybe Stable)
 - create_make_rule_precompile (Maybe Stable)
 
+## Classes
+
+- Complex_2f (Maybe Stable)
+- Complex_2d (Maybe Stable)
+
 ## Binary Compatibility
 
 ### How developers can keep binary compatibility of SPVM
