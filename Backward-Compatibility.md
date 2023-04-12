@@ -139,6 +139,14 @@ Weak references are checked using `isweak` not `is_weak`.
 - create_make_rule_native (Maybe Stable)
 - create_make_rule_precompile (Maybe Stable)
 
+### SPVM::Builder::API
+
+- new (Maybe Stable)
+
+- build_dynamic_lib_dist_precompile (Maybe Stable)
+
+- build_dynamic_lib_dist_native (Maybe Stable)
+
 ## Standard Modules
 
 ### Complex_2f
