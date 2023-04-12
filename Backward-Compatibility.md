@@ -139,10 +139,38 @@ Weak references are checked using `isweak` not `is_weak`.
 - create_make_rule_native (Maybe Stable)
 - create_make_rule_precompile (Maybe Stable)
 
-## Classes
+## Standard Modules
 
-- Complex_2f (Maybe Stable)
-- Complex_2d (Maybe Stable)
+### Complex_2f
+
+(Maybe Stable)
+
+### Complex_2d
+
+(Maybe Stable)
+
+## CPAN Modules
+
+## Math
+
+- complexf (Maybe Stable)
+- complex (Maybe Stable)
+- caddf (Maybe Stable)
+- csubf (Maybe Stable)
+- cmulf (Maybe Stable)
+- cscamulf (Maybe Stable)
+- cdivf (Maybe Stable)
+- cadd (Maybe Stable)
+- csub (Maybe Stable)
+- cmul (Maybe Stable)
+- cscamul (Maybe Stable)
+- cdiv (Maybe Stable)
+- csinf (Maybe Stable)
+- ccosf (Maybe Stable)
+- ctanf (Maybe Stable)
+- csin (Maybe Stable)
+- ccos (Maybe Stable)
+- ctan (Maybe Stable)
 
 ## Binary Compatibility
 
