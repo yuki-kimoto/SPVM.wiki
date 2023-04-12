@@ -1,16 +1,10 @@
-A complex tutorial.
+A tutorial on complex numbers in SPVM.
 
-## Complex Type
+## Complex Types
 
-Complex Type is Complex\_2f for complex float and Complex\_2d for complex double.
+Complex types are <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Complex_2f.pm">Complex\_2f</a> and <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Complex_2d.pm">Complex\_2d</a>.
 
-Complex\_2f and Complex\_2d is &lt;a href="/language.html#language-type-multi-numeric">Multi Numeric Type&lt;/a>. This is allocated on Method Call Stack.
-
-This is not Object Type which is allocated on Heap Memory.
-
-See &lt;a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/matrix">SPVM Complex Examples&lt;/a> at first.
-
-### Complex\_2f
+The Complex\_2f type is a multi-numeric type for a float complex number.
 
 ```
 use Complex_2f;
@@ -20,7 +14,7 @@ $z->{re} = 1.5f;
 $z->{im} = 1.7f;
 ```
 
-### Complex\_2d
+The Complex\_2d type is a multi-numeric type for a double complex number.
 
 ```
 use Complex_2d;
@@ -30,9 +24,17 @@ $z->{re} = 1.5;
 $z->{im} = 1.7;
 ```
 
-## New Complex Functions
+## Math Module
 
-New Complex functions
+The <a href="https://metacpan.org/pod/SPVM::Math">Math</a> module has methods to manipulate complex numbers.
+
+```
+cpanm SPVM::Math
+```
+
+## Creating Complex Numbers
+
+Complex numbers can be created by the `complexf` method and the `complex` method.
 
 ```
 use Math;
@@ -44,11 +46,11 @@ my $z = Math->complexf(1.5f, 1.7f);
 my $z = Math->complex(1.5, 1.7);
 ```
 
-## Complex Operation
+## Complex Operations
 
-### float Complex Addition, Subtract, Multiply, Scalar Multiply, Division
+These are addition, subtraction, multiplication, scalar product, and division of complex numbers.
 
-float Complex Addition, Subtract, Multiply, Scalar Multiply, Division.
+float Complex numbers:
 
 ```
 use Math;
@@ -72,7 +74,7 @@ my $z_scamul = Math->cscamulf(3, $z2);
 my $z_div = Math->cdivf($z1, $z2);
 ```
 
-### double Complex Addition, Subtract, Multiply, Scalar Multiply, Division
+double Complex numbers:
 
 ```
 use Math;
