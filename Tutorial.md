@@ -726,13 +726,12 @@ If you want to know more about the bindings of CUDA to SPVM, see the example bel
     </ul>
 </div>
 
-## Complex Values
+## Complex Numbers
 
-[SPVM::Document::Tutorial::Complex](https://metacpan.org/pod/SPVM%3A%3ADocument%3A%3ATutorial%3A%3AComplex)
+[[Complex Numbers|Complex]]
 
 # Copyright & License
 
 Copyright (c) 2023 Yuki Kimoto
 
 MIT License
-
