@@ -1,5 +1,3 @@
-=head1 CPAN Modules
-
 SPVM CPAN modules.
 
 =over 2
