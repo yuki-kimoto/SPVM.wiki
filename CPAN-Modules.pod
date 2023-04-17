@@ -1,5 +1,7 @@
 SPVM CPAN modules.
 
+=head2 Essentials
+
 =over 2
 
 =item * L<Cwd|SPVM::Cwd>
