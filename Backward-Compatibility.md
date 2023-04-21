@@ -203,3 +203,12 @@ On the other hand, implementation changes in spvm_api.c will not affect binary c
 ### Requirement 2: Do not change the Native API order defined in spvm_native.h
 
 Binary compatibility is not be kept if the order of Native APIs defined in spvm_native.h is changed (i.e., the IDs are changed in the documentation).
+
+### Requirement 3: Do not change the enumeration value published to the user.
+
+Do not change the <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language.pm#Enumeration">enumeration value</a> published to users. 
+
+A getting enumeration value is replaced to an L<interger literal|/"Integer Literal"> at compilation time.
+
+For this, if an enumeration value is changed after first publication to users, the binary compatibility is not kept.
+
