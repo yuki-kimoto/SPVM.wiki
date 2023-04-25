@@ -3,6 +3,7 @@
 Requirements to make the program thread-safe.
 
 - All class variables are private.
+- No methods other than the INIT block to set class variables.
 - All fields are private.
 - No methods other than the constructor to set fields.
 - the `INIT` method is not called except for the `INIT` block.
