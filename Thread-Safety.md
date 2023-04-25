@@ -1,6 +1,6 @@
-## Requirements to make the plugram thread-safe.
+## Requirements to make the program thread-safe.
 
-Requirements to make the plugram thread-safe.
+Requirements to make the program thread-safe.
 
 - All class variables are private.
 - All fields are private.
