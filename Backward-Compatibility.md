@@ -10,7 +10,11 @@ However, this is inconvenient. Therefore, we list the grammars and features that
 
 ### The names of keywords:
 
-The following names of the keywords are probably kept backward compatible. These are all keywords in SPVM 0.9701.
+The following names of the keywords are probably kept backward compatible (This is writen before 2023-04-25).
+
+These are all keywords in SPVM 0.971005.
+
+The has_impl keyword was renamed to the can keyword (0.971005 2023-04-25).
 
 ```
 # Keywords
@@ -19,6 +23,7 @@ allow
 as
 break
 byte
+can (Added 0.971005 2023-04-25)
 case
 cmp
 class
@@ -44,7 +49,7 @@ false
 gt
 ge
 has
-has_impl
+has_impl (Removed 0.971005 2023-04-25)
 if
 isa
 isweak
@@ -98,6 +103,7 @@ undef
 unless
 unweaken
 use
+version (Added 0.9707 2023-04-19)
 void
 warn
 while
