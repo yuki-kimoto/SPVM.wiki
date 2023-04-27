@@ -85,10 +85,6 @@ This is needed for ExtUtils::MakeMaker to get the version number in the Perl mod
 
 This is performed statically, not loading the module file, so lib/SPVM/Foo.pm must contain the version number.
 
-### Why must the version number be represented as an int array instead of a value of the double type?
-
-This is because the precision of floating point varies depending on the environment. In environments that can handle greater precision, a perfect version match cannot be achieved.
-
 ## Modules
 
 ### How is the term "module" used in SPVM?
