@@ -85,6 +85,28 @@ This is needed for ExtUtils::MakeMaker to get the version number in the Perl mod
 
 This is performed statically, not loading the module file, so lib/SPVM/Foo.pm must contain the version number.
 
+### How to compare version numbers?
+
+The get_version_number method in the Fn class is used.
+
+```
+use Fn;
+
+my $version_number = Fn->get_version_number("MyClass");
+
+if ($version_number >= 2.001003) {
+
+}
+
+if ($version_number >= 2.001) {
+
+}
+
+if ($version_number >= 2) {
+
+}
+```
+
 ## Modules
 
 ### How is the term "module" used in SPVM?
