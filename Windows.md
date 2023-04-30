@@ -8,6 +8,11 @@ https://sourceforge.net/p/mingw-w64/bugs/732/
 
 Windows 2019 of Github Action have this old version MinGW.
 
+When testing on Windows 2019, you will need to upgrade MinGW.
+
+```
+choco upgrade mingw
+```
 
 
 
