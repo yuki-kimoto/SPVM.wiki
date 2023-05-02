@@ -14,6 +14,6 @@ When testing on Windows 2019, Upgrading MinGW is required.
 choco upgrade mingw
 ```
 
-
+SPVM supports MinGW v8.1.0+.
 
 
