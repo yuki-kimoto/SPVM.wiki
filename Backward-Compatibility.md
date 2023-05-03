@@ -153,6 +153,13 @@ Weak references are checked using `isweak` not `is_weak`.
 
 - build_dynamic_lib_dist_native (Maybe Stable)
 
+### SPVM::Builder::Config
+
+- new_c99(file => $file) (Maybe Stable)
+- use_resource($class_name) (Maybe Stable)
+- add_source_file(@source_files) (Maybe Stable)
+- add_ccflag(@ccflags) (Maybe Stable)
+
 ## Standard Modules
 
 ### Complex_2f
