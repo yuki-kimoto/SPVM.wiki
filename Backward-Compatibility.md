@@ -155,10 +155,23 @@ Weak references are checked using `isweak` not `is_weak`.
 
 ### SPVM::Builder::Config
 
+- new(file => $file) (Maybe Stable)
+- new_c(file => $file) (Maybe Stable)
 - new_c99(file => $file) (Maybe Stable)
+- new_c11(file => $file) (Maybe Stable)
+- new_gnu99(file => $file) (Maybe Stable)
+- new_gnu11(file => $file) (Maybe Stable)
+- new_cpp(file => $file) (Maybe Stable)
+- new_cpp11(file => $file) (Maybe Stable)
+- new_cpp17(file => $file) (Maybe Stable)
 - use_resource($class_name) (Maybe Stable)
 - add_source_file(@source_files) (Maybe Stable)
 - add_ccflag(@ccflags) (Maybe Stable)
+- add_static_lib(@static_libs) (Maybe Stable)
+- add_lib(@libs) (Maybe Stable)
+- add_ldflag(@ldflags) (Maybe Stable)
+- force($flag) (Maybe Stable)
+- quiet($flat) (Maybe Stable)
 
 ## Standard Modules
 
