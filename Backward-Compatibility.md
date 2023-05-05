@@ -12,9 +12,11 @@ However, this is inconvenient. Therefore, we list the grammars and features that
 
 The following names of the keywords are probably kept backward compatible (This is writen before 2023-04-25).
 
-These are all keywords in SPVM 0.971005.
+These are all keywords in SPVM 0.972.
 
 The has_impl keyword was renamed to the can keyword (0.971005 2023-04-25).
+
+The ref keyword was renamed to the type_name keyword (0.972 2023-05-04).
 
 ```
 # Keywords
@@ -29,6 +31,7 @@ cmp
 class
 class_id
 copy
+compile_type_name (0.972 2023-05-04)
 default
 die
 divui
@@ -82,7 +85,7 @@ protected
 public
 precompile
 pointer
-ref
+ref (Deprecated and will be removed 0.972 2023-05-04)
 refcnt
 remui
 remul
@@ -99,6 +102,7 @@ string
 short
 scalar
 true
+type_name (Added 0.972 2023-05-04)
 undef
 unless
 unweaken
