@@ -1,16 +1,26 @@
-## Requirements to make the program thread-safe.
-
-Requirements to make the program thread-safe.
+## Requirements to make a class immutable.
 
 - All class variables are private.
+- All class variables are immutable.
 - No methods other than the INIT block to set class variables.
 - the `INIT` block (the `INIT` method) is not called except in the `INIT` block.
 - All fields are private.
+- All fields are immutable.
 - No methods other than the constructor to set fields.
 
-All <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Modules.pm">standard modules</a> are implemented by the avobe requirements. If the avobe requirements are not met, it is bugs. If backward compatibility is broken, it will be fixed.
+Most <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Modules.pm">standard modules</a> are implemented by the avobe requirements.
+
+## Requirements to make the program thread-safe.
+
+- The all methods in an immutable class is thread-safe.
+- The methods that update fields are <b>not</b> thread-safe. A lock is needed to make the method thread-safe.
 
 ## Methods that are not thread-safe
 
-- <a href="https://metacpan.org/pod/SPVM::Sys::IO#readdir">the readdir method in the Sys::IO class</a>. 
-
+- The set_value method in the Byte class.
+- The set_value method in the Short class.
+- The set_value method in the Int class.
+- The set_value method in the Long class.
+- The set_value method in the Float class.
+- The set_value method in the Double class.
+- <a href="https://metacpan.org/pod/SPVM::Sys::IO#readdir">The readdir method in the Sys::IO class</a>. 
