@@ -13,6 +13,7 @@ Most <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Modules.pm">
 ## Requirements to make the program thread-safe.
 
 - The all methods in an immutable class is thread-safe.
+- The methods that update class variables are <b>not</b> thread-safe. A lock is needed to make the method thread-safe.
 - The methods that update fields are <b>not</b> thread-safe. A lock is needed to make the method thread-safe.
 
 ## Methods that are not thread-safe
