@@ -18,10 +18,10 @@ Most <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Modules.pm">
 
 ## Methods that are not thread-safe
 
-- The set_value method in the Byte class.
-- The set_value method in the Short class.
-- The set_value method in the Int class.
-- The set_value method in the Long class.
-- The set_value method in the Float class.
-- The set_value method in the Double class.
+- The set_value method in the Mutable::Byte class.
+- The set_value method in the Mutable::Short class.
+- The set_value method in the Mutable::Int class.
+- The set_value method in the Mutable::Long class.
+- The set_value method in the Mutable::Float class.
+- The set_value method in the Mutable::Double class.
 - <a href="https://metacpan.org/pod/SPVM::Sys::IO#readdir">The readdir method in the Sys::IO class</a>. 
