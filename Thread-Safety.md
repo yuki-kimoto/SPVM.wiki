@@ -24,4 +24,15 @@ Most <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Modules.pm">
 - The set_value method in the Mutable::Long class.
 - The set_value method in the Mutable::Float class.
 - The set_value method in the Mutable::Double class.
-- <a href="https://metacpan.org/pod/SPVM::Sys::IO#readdir">The readdir method in the Sys::IO class</a>. 
+- <a href="https://metacpan.org/pod/SPVM::Sys::IO#readdir">The readdir method in the Sys::IO class</a>.
+- The methods of the ByteList class that update fields.
+- The methods of the ShortList class that update fields.
+- The methods of the IntList class that update fields.
+- The methods of the LongList class that update fields.
+- The methods of the FloatList class that update fields.
+- The methods of the DoubleList class that update fields.
+- The methods of the List class that update fields.
+- The methods of the StringList class that update fields.
+- The methods of the StringBuffer class that update fields.
+
+
