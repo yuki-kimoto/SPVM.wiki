@@ -10,3 +10,15 @@ my $list = IntList->new($array1);
 for my $elem (@$array2) { $list->push($elem); }
 my $merged_array = $list->to_array;
 ```
+
+## How to create a constant string array
+
+```
+use Immutable::StringList;
+
+my $constant_strings = Immutable::StringList->new([
+  "foo",
+  "bar",
+  "baz",
+]);
+```
