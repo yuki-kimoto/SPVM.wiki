@@ -2,7 +2,7 @@
 
 ```
 # Perl
-local $SIG{PIPE} = 'IGNORE';
+$SIG{PIPE} = 'IGNORE';
 
 # SPVM
 use Sys::Signal;
