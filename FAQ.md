@@ -111,15 +111,22 @@ if ($version_number >= 2) {
 
 ### How is the term "module" used in SPVM?
 
-The term "module" is used for the collection of files that compose a class.
-
-Math Module example:
+The term "module" is used for the user definied basic types.
 
 ```
-lib/SPVM/Math.spvm
-lib/SPVM/Math.pm
-lib/SPVM/Math.config
-lib/SPVM/Math.c
+# Modules
+class Foo {
+
+}
+
+class Foo : interface_t {
+
+}
+
+class Foo_2i : mulnum_t {
+  has x : int;
+  has y : int;
+}
 ```
 
 ## Purpose
