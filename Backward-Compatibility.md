@@ -108,7 +108,7 @@ weaken
 wo
 INIT
 __END__
-__CLASS__
+__PACKAGE__
 __FILE__
 __LINE__
 ```
