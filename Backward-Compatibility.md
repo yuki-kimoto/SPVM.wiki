@@ -135,6 +135,8 @@ Having interfaces is declared by `interface`, not `does`.
 
 Weak references are checked using `isweak` not `is_weak`.
 
+The current module name is got by `__PACKAGE__`, not `__CLASS__`.
+
 ## SPVM::Builder
 
 ### SPVM::Builder::Util::API
