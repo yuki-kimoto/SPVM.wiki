@@ -138,3 +138,12 @@ Static Perl Virtual Machine.
 ### What is the purpose of SPVM?
 
  SPVM provides fast calculation, fast array operations, easy C/C++ binding, and creating executable files.
+
+## Questions by Users
+
+### Any multithreading support? Let's say I want to run some blocking code in parallel (fork() won't work as I need shared memory). Is that possible with SPVM? How do I do that?
+
+Sorry, Currently multi-threading are not supported . If you try to run with multithreading, the object release operation will cause a segfault because there is no synchronous.
+
+I will work on multithreading after I implemenet the features (reflection) and introduce POSIX mutexes so that the SPVM program will work properly.
+
