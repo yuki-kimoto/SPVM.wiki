@@ -4,78 +4,60 @@ SPVM CPAN modules.
 
 =over 2
 
-=item * L<Cwd|SPVM::Cwd>
-
-=item * L<Digest::MD5|SPVM::Digest::MD5>
-
-=item * L<Digest::SHA|SPVM::Digest::SHA>
-
-=item * L<Errno|SPVM::Errno>
-
-=item * L<File::Basename|SPVM::File::Basename>
-
-=item * L<File::Copy|SPVM::File::Copy>
-
-=item * L<File::Glob|SPVM::File::Glob>
-
-=item * L<File::Path|SPVM::File::Path>
-
-=item * L<File::Spec|SPVM::File::Spec>
-
-=item * L<File::Temp|SPVM::File::Temp>
-
-=item * L<FindBin|SPVM::FindBin>
+=item * L<Go|SPVM::Go>
 
 =item * L<IO|SPVM::IO>
 
-=item * L<IO::File|SPVM::IO::File>
+=item * L<File::Spec|SPVM::File::Spec>
 
-=item * L<IO::Socket::INET|SPVM::IO::Socket::INET>
-
-=item * L<IO::Select|SPVM::IO::Select>
+=item * L<Sys|SPVM::Sys>
 
 =item * L<JSON|SPVM::JSON>
 
 =item * L<Math|SPVM::Math>
 
-=item * L<MIME::Base64|SPVM::MIME::Base64>
-
-=item * L<MIME::QuotedPrint|SPVM::MIME::QuotedPrint>
+=item * L<Errno|SPVM::Errno>
 
 =item * L<Regex|SPVM::Regex>
 
-=item * L<Resource::Libpng|SPVM::Resource::Libpng>
+=item * L<Thread|SPVM::Thread>
 
-=item * L<Resource::RE2|SPVM::Resource::RE2>
+=item * L<FindBin|SPVM::FindBin>
 
-=item * L<Resource::SocketUtil|SPVM::Resource::SocketUtil>
+=item * L<Unicode|SPVM::Unicode>
 
-=item * L<Resource::Zlib|SPVM::Resource::Zlib>
+=item * L<File::Copy|SPVM::File::Copy>
 
-=item * L<Sys|SPVM::Sys>
+=item * L<File::Find|SPVM::File::Find>
 
-=item * L<Sys::FileTest|SPVM::Sys::FileTest>
+=item * L<File::Glob|SPVM::File::Glob>
 
-=item * L<Sys::IO|SPVM::Sys::IO>
+=item * L<File::Path|SPVM::File::Path>
 
-=item * L<Sys::Ioctl|SPVM::Sys::Ioctl>
+=item * L<File::Temp|SPVM::File::Temp>
 
-=item * L<Sys::Poll|SPVM::Sys::Poll>
+=item * L<Digest::MD5|SPVM::Digest::MD5>
 
-=item * L<Sys::Process|SPVM::Sys::Process>
+=item * L<Digest::SHA|SPVM::Digest::SHA>
 
-=item * L<Sys::Select|SPVM::Sys::Select>
+=item * L<Mozilla::CA|SPVM::Mozilla::CA>
 
-=item * L<Sys::Signal|SPVM::Sys::Signal>
-
-=item * L<Sys::Socket|SPVM::Sys::Socket>
-
-=item * L<Sys::Time|SPVM::Sys::Time>
-
-=item * L<Sys::User|SPVM::Sys::User>
+=item * L<Net::SSLeay|SPVM::Net::SSLeay>
 
 =item * L<Time::Local|SPVM::Time::Local>
 
-=item * L<Unicode|SPVM::Unicode>
+=item * L<MIME::Base64|SPVM::MIME::Base64>
+
+=item * L<HTTP::Minimal|SPVM::HTTP::Minimal>
+
+=item * L<Resource::RE2|SPVM::Resource::RE2>
+
+=item * L<File::Basename|SPVM::File::Basename>
+
+=item * L<Resource::Zlib|SPVM::Resource::Zlib>
+
+=item * L<Resource::Libpng|SPVM::Resource::Libpng>
+
+=item * L<Resource::SocketUtil|SPVM::Resource::SocketUtil>
 
 =back
