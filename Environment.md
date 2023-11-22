@@ -17,6 +17,14 @@ pacman -Syu
 pacman -S vim
 ```
 
+Enable paste.
+
+`vim ~/.vimrc`
+
+```
+set mouse-=a
+```
+
 ### gcc
 
 By this, `gcc` command uses  `/mingw64/bin/gcc`
@@ -53,16 +61,6 @@ pacman -S mingw-w64-x86_64-perl
 perl -v
 
 which perl
-```
-
-### vim
-
-Enable paste
-
-`vim ~/.vimrc`
-
-```
-set mouse-=a
 ```
 
 ### cpanm
