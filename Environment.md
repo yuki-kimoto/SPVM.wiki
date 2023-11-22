@@ -25,6 +25,8 @@ Enable paste.
 set mouse-=a
 ```
 
+From <a href="https://github.com/mintty/mintty/issues/849">Copy and Paste from Vim</a>
+
 ### gcc
 
 By this, `gcc` command uses  `/mingw64/bin/gcc`
@@ -69,6 +71,3 @@ which perl
 ```
 cpan App::cpanminus
 ```
-
-
-From <a href="https://github.com/mintty/mintty/issues/849">Copy and Paste from Vim</a>
