@@ -11,6 +11,12 @@ Run `MSYS2 MinGW 64bit` shell (Not `MSYS2 MSYS` shell).
 pacman -Syu
 ```
 
+### Vim
+
+```
+pacman -S vim
+```
+
 ### gcc
 
 By this, `gcc` command uses  `/mingw64/bin/gcc`
