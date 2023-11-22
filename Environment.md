@@ -2,6 +2,12 @@
 
 Building pure MinGW 64bit environment for Perl.
 
+### Update packman repository
+
+```
+pacman -Syu
+```
+
 ### gcc
 
 Run `MSYS2 MinGW 64bit` (Not `MSYS2 MSYS`). By this, `gcc` command uses  `/mingw64/bin/gcc`
