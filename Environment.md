@@ -71,3 +71,9 @@ which perl
 ```
 cpan App::cpanminus
 ```
+
+### Git
+
+```
+pacman -S git
+```
