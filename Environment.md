@@ -1,6 +1,9 @@
 ## MSYS2
 
 Building pure MinGW 64bit environment for Perl.
+### Shell
+
+Run `MSYS2 MinGW 64bit` shell (Not `MSYS2 MSYS` shell). 
 
 ### Update packman repository
 
@@ -10,9 +13,11 @@ pacman -Syu
 
 ### gcc
 
-Run `MSYS2 MinGW 64bit` (Not `MSYS2 MSYS`). By this, `gcc` command uses  `/mingw64/bin/gcc`
+By this, `gcc` command uses  `/mingw64/bin/gcc`
 
 ```
+pacman -S mingw-w64-x86_64-toolchain
+
 gcc
 
 which gcc
