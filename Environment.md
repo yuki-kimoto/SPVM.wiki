@@ -41,11 +41,6 @@ which gcc
 
 ### make
 
-Install `make`.
-```
-pacman -S make
-```
-
 Use `mingw32-make` by `make` command.
 
 `vim ~/.bashrc`
