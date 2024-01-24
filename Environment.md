@@ -1,6 +1,7 @@
 ## MSYS2
 
 Building pure MinGW 64bit environment for Perl.
+
 ### Shell
 
 Run `MSYS2 MinGW 64bit` shell (Not `MSYS2 MSYS` shell). 
@@ -71,4 +72,16 @@ cpan App::cpanminus
 
 ```
 pacman -S git
+```
+
+### FAQ
+
+#### Perl onliners does not work well on `MSYS2 MinGW 64bit` shell.
+
+Yes, it is. You will have problems `perl -pi` and new line(CRLF).
+
+If you run Perl oneliners, you should open `MSYS2 MSYS` shell.
+
+```
+C:/msys64/msys2.exe
 ```
