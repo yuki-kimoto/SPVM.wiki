@@ -15,6 +15,8 @@ The config file "lib/SPVM/Eg/CSS/Box.config" can't be parsed: Can't find the con
         SPVM::Builder::Util::API::create_make_rule_native("Eg::CSS::Box") called at Makefile.PL line 65
 ```
 
+You have `Eg::CSS::Box::Resource` in `lib/Eg/CSS/Box/Resource.config` in this example.
+
 Add "lib" to module searching directory.
 
 ```
@@ -29,7 +31,6 @@ sub MY::postamble {
     local @INC = @INC;
     unshift @INC, 'lib';
     
-    $make_rule .= SPVM::Builder::Util::API::create_make_rule_native('Eg::CSS::Box::Resource');
     $make_rule .= SPVM::Builder::Util::API::create_make_rule_native('Eg::CSS::Box');
     
   }
