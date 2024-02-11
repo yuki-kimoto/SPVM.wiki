@@ -10,37 +10,37 @@ However, this is inconvenient. Therefore, we list the grammars and features that
 
 ### The names of keywords:
 
-The following names of the keywords are probably kept backward compatible.
+The following names of the keywords are probably kept backward compatible(a few will be changed).
 
-These are all keywords in SPVM 0.985.
+These are all keywords in SPVM 0.989070.
 
 ```
 # Keywords
 alias
 allow
+args_width
 as
+basic_type_id
 break
 byte
 can
 case
 cmp
 class
-class_id
-copy
 compile_type_name
+copy
 default
 die
-divui
-divul
+div_uint
+div_ulong
 double
 dump
 elsif
 else
 enum
 eq
-error
-error_code
 eval
+eval_error_id
 extends
 for
 float
@@ -49,23 +49,28 @@ gt
 ge
 has
 if
-isa
-isweak
-is_type
-is_read_only
 interface
 int
 interface_t
+isa
+isa_error
+isweak
+is_compile_type
+is_type
+is_error
+is_read_only
 last
 length
 lt
 le
 long
 make_read_only
-my
-mulnum_t
 method
+mod_uint
+mod_ulong
+mulnum_t
 mutable
+my
 native
 ne
 next
@@ -80,15 +85,12 @@ protected
 public
 precompile
 pointer
-remui
-remul
 return
 require
 required
 rw
 ro
 say
-set_error_code
 static
 switch
 string
@@ -115,7 +117,7 @@ __LINE__
 
 If new keywords are added to Perl with a different meaning, we will not use them.
 
-The reason for this is simply that our implementation was earlier, and we learned from the keywords used in the object-oriented CPAN modules and object-oriented keywords in Raku(Perl 6), and we already released <a href="https://metacpan.org/search?size=20&q=SPVM">more than 20 SPVM modules on CPAN</a>(This was written at 2023-04-06). If keywords are changed, it is a lot of work to keep up with the changes.
+The reason for this is simply that our implementation was earlier, and we learned from the keywords used in the object-oriented CPAN modules and object-oriented keywords in Raku(Perl 6), and we already released <a href="https://metacpan.org/search?size=20&q=SPVM">more than 100 SPVM classes on CPAN</a>(This was written at 2023-04-06). If keywords are changed, it is a lot of work to keep up with the changes.
 
 Below are answers to your concerns.
 
