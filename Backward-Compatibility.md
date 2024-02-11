@@ -1,14 +1,12 @@
 Backward Compatibility.
 
-## SPVM Language
+## Policy of Keeping Backward Compatibility
 
-There is currently no stated policy to keep the backward compatibility of the SPVM language.
+There is currently no policy to keep the backward compatibility of the SPVM language.
 
-If you look at Changes, you will notice that a lot of backward compatibility are broken .
+If you look at <a href="https://github.com/yuki-kimoto/SPVM/blob/master/Changes">Changes</a>, you see a lot of breaking backward compatibility.
 
-However, this is inconvenient. Therefore, we list the grammars and features that will probably be kept backward compatible.
-
-### The names of keywords:
+## Keywords
 
 The following names of the keywords are probably kept backward compatible(a few will be changed).
 
