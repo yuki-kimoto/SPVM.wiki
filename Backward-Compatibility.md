@@ -6,6 +6,8 @@ There is currently no policy to keep the backward compatibility of the SPVM lang
 
 If you look at <a href="https://github.com/yuki-kimoto/SPVM/blob/master/Changes">Changes</a>, you see a lot of breaking backward compatibility.
 
+You expect backward compatibility to improve little by little as more modules are released to CPAN. For now, there are <a href="https://metacpan.org/search?size=20&q=SPVM">more than 100 SPVM modules on CPAN</a>.
+
 ## Keywords
 
 The following names of the keywords are probably kept backward compatible(a few will be changed).
