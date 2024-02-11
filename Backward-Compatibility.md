@@ -117,7 +117,7 @@ __LINE__
 
 If new keywords are added to Perl with a different meaning, we will not use them.
 
-The reason for this is simply that our implementation was earlier, and we learned from the keywords used in the object-oriented CPAN modules and object-oriented keywords in Raku(Perl 6), and we already released <a href="https://metacpan.org/search?size=20&q=SPVM">more than 100 SPVM classes on CPAN</a>(This was written at 2023-04-06). If keywords are changed, it is a lot of work to keep up with the changes.
+The reason for this is simply that our implementation was earlier, and we learned from the keywords used in the object-oriented CPAN modules and object-oriented keywords in Raku(Perl 6), and we already released <a href="https://metacpan.org/search?size=20&q=SPVM">more than 100 SPVM classes on CPAN</a>. If keywords are changed, it is a lot of work to keep up with the changes.
 
 Below are answers to your concerns.
 
