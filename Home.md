@@ -1,4 +1,4 @@
-SPVM Wiki.
+SPVM Wiki describes various things about the SPVM language.
 
 - [[Array]]
 - [[Backward Compatibility]]
@@ -9,10 +9,14 @@ SPVM Wiki.
 - [[Environment]]
 - [[FAQ]]
 - [[Floating Point]]
+- [[make]]
+- [[Repositories]]
+- [[Signal]]
+- [[spvmcc]]
 - [[spvmdist]]
 - [[Syntax]]
+- [[Test]]
 - [[Thread Safety]]
 - [[Tutorial]]
 - [[Utilities]]
 - [[Windows]]
-
