@@ -50,10 +50,6 @@ SPVM Wiki describes various things about the SPVM language.
 
 - [[FAQ]]
 
-## Utilities
-
-- [[Utilities]]
-
 ## OS
 
 - [[Windows]]
