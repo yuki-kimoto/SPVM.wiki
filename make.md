@@ -39,3 +39,7 @@ sub MY::postamble {
 }
 
 ```
+
+(Add the following comment at 2024-02-23)
+
+This @INC adding code is output to Makefile.PL in recent versions of the spvmdist command.
