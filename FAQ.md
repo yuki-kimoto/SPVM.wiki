@@ -111,23 +111,9 @@ if ($version_number >= 2) {
 
 ### How is the term "module" used in SPVM?
 
-The term "module" is used for the user definied basic types.
+The term "module" is not used in the SPVM language, but we are used to say "CPAN modules"(we does not say "CPAN classes").
 
-```
-# Modules
-class Foo {
-
-}
-
-class Foo : interface_t {
-
-}
-
-class Foo_2i : mulnum_t {
-  has x : int;
-  has y : int;
-}
-```
+So SPVM::Foo class can be called by SPVM::Foo module.
 
 ## Purpose
 
@@ -147,3 +133,6 @@ Sorry, Currently multi-threading are not supported . If you try to run with mult
 
 I will work on multithreading after I implemenet the features (reflection) and introduce POSIX mutexes so that the SPVM program will work properly.
 
+(The following anwer is added at 2024/02/23)
+
+<a href="https://metacpan.org/pod/SPVM::Thread">SPVM::Thread</a> was released.
