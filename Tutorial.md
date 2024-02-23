@@ -18,9 +18,9 @@ cpan SPVM
 
 ### Creating SPVM classes
 
-Create a SPVM class. The name is "SPVM::MyMath".
+Create a SPVM class. The name is `SPVM::MyMath`.
 
-Create "SPVM/MyMath.spvm" in the "lib" directory. The extension of a SPVM class is "spvm".
+Create the `SPVM/MyMath.spvm` file in the `lib` directory. The extension of a SPVM class is `spvm`.
 
 Write the following code.
 
@@ -87,7 +87,7 @@ int[]
 
 ### Local Variable Declaration
 
-The `my` keyword declare a local variable(a lexical variable in Perl).
+The `my` keyword declares a local variable(a lexical variable in Perl).
 
 ```
 my $total : int = 0;
@@ -172,7 +172,7 @@ $total = $total + $nums->[$i];
 
 ### for Statement
 
-See the for Statement.
+See the for statement.
 
 ```
 for (my $i = 0; $i < @$nums; $i++) {
@@ -192,7 +192,7 @@ return $total;
 
 ## Call SPVM Methods from Perl
 
-Create "sum.pl" file and write the following code. This is a Perl program.
+Create `sum.pl` file and write the following code. This is a Perl program.
 
 ```
 use strict;
@@ -210,15 +210,15 @@ print "Total: $total\n";
 # Call method with packed data
 my $nums_packed = pack('l*', 3, 6, 8, 9);
 my $api = SPVM::api();
-my $sp_nums = $api->new_int_array_from_bin($nums_packed);
-my $total_packed = SPVM::MyMath->sum($sp_nums);
+my $spvm_nums = $api->new_int_array_from_bin($nums_packed);
+my $total_packed = SPVM::MyMath->sum($spvm_nums);
 
 print "Total Packed: $total_packed\n";
 ```
 
-### Add library path
+### Adding library pathes
 
-The followings are the conventions and add current script directry's "lib" directory to library path .
+The `lib` directory is added to library searching pathes using `lib` module.
 
 ```
 use strict;
@@ -227,58 +227,50 @@ use FindBin;
 use lib "$FindBin::Bin/lib";
 ```
 
-### use SPVM class
+### Loading SPVM classes
 
-use SPVM class.
+The `use` function given `SPVM` and a SPVM class name loads a SPVM class.
 
 ```
 use SPVM 'MyMath';
 ```
 
-In this place, compilation is not done. Collect SPVM classes.
+### Call SPVM Methods
 
-### Call SPVM Method
-
-Call SPVM Method. It's amazing that SPVM method can be called as Perl method.
+Call a SPVM method.
 
 ```
 # Call method
 my $total = SPVM::MyMath->sum([3, 6, 8, 9]);
 ```
 
-Perl array reference is converted to SPVM int array.
+a Perl array reference is converted to a SPVM int array.
 
 See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/ExchangeAPI.pm">Exchange API</a> in SPVM document.
 
+The returned SPVM int value is converted to a Perl scalar.
 
-SPVM int return value is converted to Perl Scalar.
+### Call SPVM Methods with packed data
 
-### Call SPVM Method with packed data
-
-you can pass packed binary data. The new_int_array_from_bin method creates SPVM int array from packed binary data. This is efficient.
+Packed binary data can be passed. The `new_int_array_from_bin` method in SPVM exchange APIs creates a SPVM int array from packed binary data. 
 
 ```
 # Call method with packed data
 my $nums_packed = pack('l*', 3, 6, 8, 9);
 my $api = SPVM::api();
-my $sp_nums = $api->new_int_array_from_bin($nums_packed);
-my $total_packed = SPVM::MyMath->sum($sp_nums);
+my $spvm_nums = $api->new_int_array_from_bin($nums_packed);
+my $total_packed = SPVM::MyMath->sum($spvm_nums);
 ```
+## How To Improve SPVM Performance
 
-<h3>How to improve SPVM Performance</h2>
+### Method Precompiling
 
-See How to improve SPVM Performance.
-
-If you're searching SPVM for performance reasons, here's what you really want to see.
-
-# How To Improve SPVM Performance using SPVM Precompile and SPVM Native API
-
-SPVM Module:
+A method can be compiled to a machine code using the `precompile` attribute.
 
 ```
 # lib/SPVM/MyMath.spvm
 class MyMath {
-  static method sum : int ($nums : int[]) {
+  precompile static method sum : int ($nums : int[]) {
     
     my $total = 0;
     for (my $i = 0; $i < @$nums; $i++) {
@@ -290,74 +282,30 @@ class MyMath {
 }
 ```
 
-Use SPVM Module from Perl
+Environment Variable `SPVM_BUILD_DIR` must be set for precompiled methods.
 
 ```
-# sum.pl
-use strict;
-use warnings;
-use FindBin;
-use lib "$FindBin::Bin/lib";
-
-use SPVM 'MyMath';
-
-# Call method
-my $total = SPVM::MyMath->sum([3, 6, 8, 9]);
-
-print "Total: $total\n";
-
-# Call method with packed data
-my $nums_packed = pack('l*', 3, 6, 8, 9);
-my $api = SPVM::api();
-my $sp_nums = $api->new_int_array_from_bin($nums_packed);
-my $total_packed = SPVM::MyMath->sum($sp_nums);
-
-print "Total Packed: $total_packed\n";
+# bash example
+export SPVM_BUILD_DIR=~/.spvm_build
 ```
 
-Precompiled SPVM Method. This means SPVM code is converted to Machine Code:
+### Native Classes
+
+Create a SPVM <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/NativeClass.pm">native class</a> to call C/C++ functions.
+
+The `native` attribute indicates the method is a native method.
+
+Write a SVPM class in `lib/SPVM/MyMath.spvm`.
 
 ```
-# lib/SPVM/MyMath.spvm
-class MyMath : precompile {
-  static method sum_precompile : int ($nums : int[]) {
-    
-    my $total = 0;
-    for (my $i = 0; $i < @$nums; $i++) {
-      $total += $nums->[$i];
-    }
-    
-    return $total;
-  }
-}
-```
-
-Call SPVM Precompile Method from Perl
-
-```
-# sum_precompile.pl
-use strict;
-use warnings;
-use FindBin;
-use lib "$FindBin::Bin/lib";
-
-use SPVM 'MyMath';
-
-# Call precompile method
-my $total_precompile = SPVM::MyMath->sum_precompile([3, 6, 8, 9]);
-
-print "Total Precompile: $total_precompile\n";
-```
-
-SPVM Native Method. This means SPVM method call C/C++ native method:
-
-```
-# lib/SPVM/MyMath.spvm
 class MyMath {
   native static method sum_native : int ($nums : int[]);
 }
+```
 
-// lib/SPVM/MyMath.c
+Write a C source code in `lib/SPVM/MyMath.c`.
+
+```
 #include "spvm_native.h"
 
 int32_t SPVM__SPVM__MyMath__sum_native(SPVM_ENV* env, SPVM_VALUE* stack) {
@@ -377,19 +325,21 @@ int32_t SPVM__SPVM__MyMath__sum_native(SPVM_ENV* env, SPVM_VALUE* stack) {
   
   return 0;
 }
+```
 
-# lib/SPVM/MyMath.config
+Write a config file in `lib/SPVM/MyMath.config` for a native class.
 
+```
 use strict;
 use warnings;
 
 use SPVM::Builder::Config;
-my $config = SPVM::Builder::Config->new_c99;
+my $config = SPVM::Builder::Config->new_gnu99(file => __FILE__);
 
 $config;
 ```
 
-Use SPVM Native Method from Perl
+Call a native method from Perl.
 
 ```
 # sum_native.pl
@@ -406,166 +356,31 @@ my $total_native = SPVM::MyMath->sum_native([3, 6, 8, 9]);
 print "Total Native: $total_native\n";
 ```
 
-Environment Variable "SPVM\_BUILD\_DIR" must be set for precompile and native method
+Environment Variable `SPVM_BUILD_DIR` must be set for precompiled methods and native methods.
 
 ```
 # bash example
 export SPVM_BUILD_DIR=~/.spvm_build
 ```
 
-# How To Bind C/C++/CUDA Library to SPVM
+## How To Bind C/C++/CUDA Libraries to SPVM
 
-The advantage of SPVM is that you can easily bind C/C++/CUDA.
+SVPM can bind functions of C/C++/CUDA.
 
-Methods bound with SPVM can be easily called from Perl.
+At first, see <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/NativeClass.pm">Native Class</a> and <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/NativeAPI.pm">Native APIs</a> in SPVM document.
 
-Before reading this page, you need to understand Native API.
+The following example binds C functions to SPVM.
 
-## Binding your own C language library
+<a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/native/bind_clib">Bind C functions to SPVM</a>
 
-First, let's bind our own C library.
-
-The following source code is the completed source code.
-
-I will explain using this source code.
-
-See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/NativeClass.pm">NativeClass</a> in SPVM document.
-
-Create a C language library for summation and call it from Perl.
-
-```
-# bind_clib.pl
-use strict;
-use warnings;
-
-use FindBin;
-use lib "$FindBin::Bin/lib";
-
-use SPVM 'BindCLib';
-
-my $total = SPVM::BindCLib->sum([1, 2, 3, 4]);
-
-print "Total: $total\n";
-```
-
-SPVM Method Definition.
-
-```
-# lib/SPVM/BindCLib.spvm
-class BindCLib {
-  native static method sum : int ($nums : int[]);
-}
-```
-
-Native Config.
-
-```
-# lib/SPVM/BindCLib.config
-use strict;
-use warnings;
-
-use SPVM::Builder::Config;
-my $config = SPVM::Builder::Config->new_c99;
-
-$config;
-```
-
-Call C library from C program.
-
-```
-// lib/SPVM/BindCLib.c
-#include "spvm_native.h"
-
-#include "bind_clib.h"
-
-int32_t SPVM__SPVM__BindCLib__sum(SPVM_ENV* env, SPVM_VALUE* stack) {
-  
-  void* sv_nums = stack[0].oval;
-  
-  int32_t length = env->length(env, stack, sv_nums);
-  
-  int32_t* nums = env->get_elems_int(env, stack, sv_nums);
-  
-  int32_t total = bind_clib_sum(nums, length);
-  
-  stack[0].ival = total;
-  
-  return 0;
-}
-```
-
-Notice the line reading the header.
-
-    #include "bind_clib.h"
-
-This header is included from "lib/SPVM/BindCLib.native/include/bind\_clib.h". This is pure C header file.
-
-```
-#include <inttypes.h>
-
-int32_t bind_clib_sum(int32_t* nums, int32_t length);
-```
-
-SPVM sets the include directory("SPVM/BindCLib.native/include") as the default header file read path.
-
-C library source file is "lib/SPVM/BindCLib.native/src/bind\_clib.c". This is pure C source file.
-
-```
-#include "bind_clib.h"
-
-int32_t bind_clib_sum(int32_t* nums, int32_t length) {
-  
-  int32_t total = 0;
-  for (int32_t i = 0; i < length; i++) {
-    total += nums[i];
-  }
-  
-  return total;
-}
-```
-
-SPVM compiles all source files in the source directory("SPVM/BindCLib.native/src"). It can contain multiple source files.
-
-See [SPVM:Document::NativeAPI](SPVM:Document::NativeAPI) about the details of the native APIs.
-
-## How to bind other C Library to SPVM
-
-If you want to know more about the bindings of other C libraries, see the example below.
+See also the following examples.
 
 <div>
     <ul>
       <li><a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/native/zlib">Bind zlib to SPVM</a></li>
       <li><a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/native/gsl">Bind GSL to SPVM</a></li>
       <li><a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/native/openmp">Bind OpenMP to SPVM</a></li>
-    </ul>
-</div>
-
-## How to bind C++ Library to SPVM
-
-If you want to know more about the bindings of C++ libraries to SPVM, see the example below.
-
-<div>
-    <ul>
-      <li><a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/native/eigen">Bind Eigen to SPVM</a></li>
-    </ul>
-</div>
-
-## How to bind CUDA to SPVM
-
-If you want to know more about the bindings of CUDA to SPVM, see the example below.
-
-<div>
-    <ul>
+      <li><a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/native/eigen">Bind Eigen(a C++ library) to SPVM</a></li>
       <li><a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/native/cuda_add">Bind CUDA to SPVM</a></li>
     </ul>
 </div>
-
-## Complex Numbers
-
-[[Complex Numbers|Complex]]
-
-# Copyright & License
-
-Copyright (c) 2023 Yuki Kimoto
-
-MIT License
