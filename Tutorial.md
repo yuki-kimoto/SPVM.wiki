@@ -44,7 +44,7 @@ class MyMath {
 }
 ```
 
-See also &lt;a href="/language.html#language-class">Class - SPVM Language Specification&lt;/a> about Class.
+See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language/Class.pm">Class</a> in SPVM document.
 
 ### Method Definition
 
@@ -59,7 +59,7 @@ class MyMath {
 }
 ```
 
-See also &lt;a href="/language.html#language-method">Method - SPVM Language Specification&lt;/a> about Method.
+See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language/Class.pm#Method">Class</a> in SPVM document.
 
 ### Numeric Types
 
@@ -69,69 +69,7 @@ See also &lt;a href="/language.html#language-method">Method - SPVM Language Spec
 int
 ```
 
-SPVM has the following types as other numeric types.
-
-<div>
-    <table>
-      <tr>
-        <th>
-          <br>SPVM numric type</br>
-        </ th>
-        <th>
-          <br>C99 type>
-        </ th>
-      </tr>
-      <tr>
-        <td>
-          <br>byte</br>
-        </td>
-        <td>
-          int8_t
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <br>short</br>
-        </td>
-        <td>
-          int16_t
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <br>int</br>
-        </td>
-        <td>
-          int32_t
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <br>long</br>
-        </td>
-        <td>
-          int64_t
-        </td>
-      </tr>
-      <tr>
-        <td>
-          <br>float</br>
-        </td>
-        <td>
-          float
-        </td>
-      <tr>
-        <td>
-          <br>double</br>
-        </td>
-        <td>
-          double
-        </td>
-      </tr>
-    </table>
-</div>
-
-See also &lt;a href="http://59.106.185.196:3000/spvmdoc-public/language.html#language-type">Type - SPVM Language Specification&lt;/a> about Type.
+See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language/Types.pm">Types</a> in SPVM document.
 
 ### Array Types
 
@@ -144,8 +82,6 @@ int[]
 The numeric array type guarantees that the values are consecutive in memory.
 
 In this point, unlike Perl where all value are assigned to the dynamic type SV, SPVM has a static type, so it can represent a efficient sequence of numbers.
-
-See also &lt;a href="http://59.106.185.196:3000/spvmdoc-public/language.html#language-type">Type - SPVM Language Specification&lt;/a> about Type.
 
 ### Local Variable Declaration
 
@@ -162,10 +98,6 @@ my $total : int = 0;
 ```
 
 0 on the right side is a signed 32-bit integer, so the type of the variable is automatically determined by type inference.
-
-See also &lt;a href="/language.html#language-local-var">Local Variable - SPVM Language Specification&lt;/a> about Local Variable Declaration.
-
-See also &lt;a href="/language.html#language-type-inference">Type Inference - SPVM Language Specification&lt;/a> about Type Inference.
 
 ### Integer Literal
 
@@ -203,7 +135,7 @@ SPVM has the following Literal.
 "Hello World!"
 ```
 
-See also &lt;a href="/language.html#language-literal">Literal - SPVM Language Specification&lt;/a> about Literal.
+See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language/Tokenization.pm">Lexical Tokenization</a> in SPVM document.
 
 ### Get Array Length
 
@@ -223,11 +155,7 @@ See @$nums.
 
 @ is Array Length Operator to get array length.
 
-Unlike Perl, which is context sensitive, Array Length Operator of SPVM always returns the length of the array.
-
-Note that SPVM has no context.
-
-See &lt;a href="/language.html#language-operator-array-length">Array Length Operator - SPVM Language Specification&lt;/a> about Array Length Operator
+Unlike Perl, which is context sensitive, The array length operator of SPVM always returns the length of the array.
 
 ### Increment Operator
 
@@ -237,10 +165,6 @@ Incremental Operator increment the value.
 $i++
 ```
 
-See &lt;a href="http://59.106.185.196:3000/spvmdoc-public/language.html#language-operator-inc">Increment Operator - SPVM Language Specification&lt;/a> about Incremental Operator.
-
-See &lt;a href="http://59.106.185.196:3000/spvmdoc-public/language.html#language-operator-dec">Decrement Operator - SPVM Language Specification&lt;/a> about Decrement Operator.
-
 ### Array Access
 
 Array Access can be done by "->" Arrow Operator.
@@ -248,8 +172,6 @@ Array Access can be done by "->" Arrow Operator.
 ```
 $nums->[$i]
 ```
-
-See &lt;a href="http://59.106.185.196:3000/spvmdoc-public/language.html#language-array">Array - SPVM Language Specification&lt;/a> about Array operation.
 
 ### Addition Operator
 
@@ -265,10 +187,6 @@ This is same as the following Additon Operator and Assignment Operator.
 $total = $total + $nums->[$i];
 ```
 
-SPVM has many operators.
-
-See &lt;a href="/language.html#language-operator">Operator - SPVM Language Specification&lt;/a> about Opeartor.
-
 ### for Statement
 
 Next, see for Statement.
@@ -279,9 +197,7 @@ for (my $i = 0; $i < @$nums; $i++) {
 }
 ```
 
-See &lt;a href="/language.html#language-statement-for">for Statement - SPVM Language Specification&lt;/a> about for Statement.
-
-See &lt;a href="/language.html#language-statement">Statement - SPVM Language Specification&lt;/a> about Statement like if Statement, while Statement, and switch Statement.
+See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language/Statements.pm">Statements</a> in SPVM document.
 
 ### return Statement
 
@@ -290,8 +206,6 @@ At last, return Statement.
 ```
 return $total;
 ```
-
-See &lt;a href="/language.html#language-statement-return">return Statement - SPVM Language Specification&lt;/a> about return Statement.
 
 ## Call SPVM Method from Perl
 
@@ -351,15 +265,14 @@ my $total = SPVM::MyMath->sum([3, 6, 8, 9]);
 
 Perl array reference is converted to SPVM int array.
 
-See &lt;a href="/exchange-api.html#exchange-api-perl-data-to-spvm-value">Convert Perl Data to SPVM Value - SPVM Exchange AP_/a_ about Conversion of Perl Data to SPVM Value.
+See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/ExchangeAPI.pm">Exchange API</a> in SPVM document.
+
 
 SPVM int return value is converted to Perl Scalar.
 
-See &lt;a href="/exchange-api.html#exchange-api-spvm-value-to-perl-data">Converting SPVM Value to Perl Data - SPVM Exchange AP_/a_ about Conversion of Perl Data to SPVM Value.
-
 ### Call SPVM Method with packed data
 
-you can pass packed binary data. ["new\_int\_array\_from\_bin" in SPVM::ExchangeAPI](https://metacpan.org/pod/SPVM%3A%3AExchangeAPI#new_int_array_from_bin) create SPVM int array from packed binary data. This is efficient.
+you can pass packed binary data. The new_int_array_from_bin method creates SPVM int array from packed binary data. This is efficient.
 
 ```
 # Call method with packed data
@@ -369,7 +282,7 @@ my $sp_nums = $api->new_int_array_from_bin($nums_packed);
 my $total_packed = SPVM::MyMath->sum($sp_nums);
 ```
 
-&lt;h3>How to improve SPVM Performance&lt;/h2>
+<h3>How to improve SPVM Performance</h2>
 
 See How to improve SPVM Performance.
 
@@ -525,12 +438,6 @@ Methods bound with SPVM can be easily called from Perl.
 
 Before reading this page, you need to understand Native API.
 
-<div>
-    <ul>
-      <li><a href="/blog/20200702071424.html">How to improve SPVM Performance - Precompile and Native API</a></li>
-    </ul>
-</div>
-
 ## Binding your own C language library
 
 First, let's bind our own C library.
@@ -539,7 +446,7 @@ The following source code is the completed source code.
 
 I will explain using this source code.
 
-&lt;a href="https://github.com/yuki-kimoto/SPVM/tree/master/examples/native/bind\_clib">SPVM Native Example - Bind C Library&lt;/a>
+See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/NativeClass.pm">NativeClass</a> in SPVM document.
 
 Create a C language library for summation and call it from Perl.
 
