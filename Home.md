@@ -1,6 +1,6 @@
 SPVM Wiki describes various things about the SPVM language.
 
-## Tutorial
+## SPVM Tutorial
 
 - [[Tutorial]]
 
