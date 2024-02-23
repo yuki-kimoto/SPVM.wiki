@@ -85,3 +85,11 @@ If you run Perl oneliners, you should open `MSYS2 MSYS` shell.
 ```
 C:/msys64/msys2.exe
 ```
+
+#### Why are the strings of a program compiled with msys2 MinGW 64-bit garbled when output to the console?
+
+I still don't know why. However, if I change the codepage to UTF-8, UTF-8 is output correctly.
+
+```
+chcp.com 65001
+```
