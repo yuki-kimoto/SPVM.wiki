@@ -2,7 +2,7 @@ SPVM Wiki describes various things about the SPVM language.
 
 ## SPVM Tutorial
 
-- [[Tutorial]]
+- [[SPVM Tutorial|Tutorial]]
 
 ## Modules
 
