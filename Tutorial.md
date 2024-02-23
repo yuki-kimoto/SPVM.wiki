@@ -1,5 +1,7 @@
 # SPVM Tutorial
 
+<img src="https://github.com/yuki-kimoto/SPVM/raw/master/logo/spvm_logo.jpg" width="160px">
+
 This tutorial describes how to use the SPVM language for beginners.
 
 ## Installing SPVM
