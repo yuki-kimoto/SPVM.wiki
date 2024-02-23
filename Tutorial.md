@@ -1,4 +1,4 @@
-This is an introduction to SPVM.
+This tutorial describes how to use the SPVM language for beginners.
 
 ## Installing SPVM
 
@@ -6,17 +6,23 @@ SPVM is a CPAN module. SPVM can be installed from CPAN.
 
 ```
 cpanm SPVM
+```
 
+or 
+
+```
 cpan SPVM
 ```
 
 ## Getting Started
 
-### Creating SPVM class
+### Creating SPVM classes
 
-Create SPVM class. The extension is "spvm". In this example, the name of SPVM class is "SPVM/MyMath.spvm".
+Create a SPVM class. The name is "SPVM::MyMath".
 
-Create "SPVM/MyMath.spvm" in the "lib" directory, and you write the following code.
+Create "SPVM/MyMath.spvm" in the "lib" directory. The extension of a SPVM class is "spvm".
+
+Write the following code.
 
 ```
 # lib/SPVM/MyMath.spvm
@@ -48,22 +54,22 @@ See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language
 
 ### Method Definition
 
-The `method` keyword defines a method. If the method doesn't have the instance, you define a static method using a `static` attribute.
+The `method` keyword defines a method.
+
+Define a class method using the `static` attribute.
 
 ```
 class MyMath {
-  # Static method definition
+  # Class method definition
   static method sum : int ($nums : int[]) {
     
   }
 }
 ```
 
-See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language/Class.pm#Method">Class</a> in SPVM document.
-
 ### Numeric Types
 
-`int` type in sum return value is signed 32bit integer type. This is same as C99 int32\_t.
+The sum method returns a value of the `int` type. The `int` type is signed 32bit integer type.
 
 ```
 int
@@ -73,73 +79,58 @@ See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language
 
 ### Array Types
 
-`int[]` type in sum arguments is array of int type. 
+`int[]` type in arguments in the sum method is the int array type. 
 
 ```
 int[]
 ```
 
-The numeric array type guarantees that the values are consecutive in memory.
-
-In this point, unlike Perl where all value are assigned to the dynamic type SV, SPVM has a static type, so it can represent a efficient sequence of numbers.
-
 ### Local Variable Declaration
 
-Write Local Variable Declaration by `my` keyword. You can initialize variables at the same time you declare variables.
+The `my` keyword declare a local variable(a lexical variable in Perl).
+
+```
+my $total : int = 0;
+```
+
+SPVM has type inference, so you can omit types.
 
 ```
 my $total = 0;
 ```
 
-The above declaration has the same meaning as:
-
-```
-my $total : int = 0;
-```
-
-0 on the right side is a signed 32-bit integer, so the type of the variable is automatically determined by type inference.
-
 ### Integer Literal
 
-0 is Integer Literal. 
+0 is an integer literal. 
 
 ```
-my $total : int = 0;
+my $total = 0;
 ```
 
-SPVM has the following Literal.
-
-<div>
-    <ul>
-      <li>Integer Literal</li>
-      <li>Floating Point Literal</li>
-      <li>Charater Literal</li>
-      <li>String Literal</li>
-    </ul>
-</div>
+SPVM has the following literals.
 
 ```
-# Integer Literal
+# Integer literal
 123
 123_456_789
 
-# Floating Point Literal
+# Floating point literal
 1.32
 1.32f
 
-# Character Literal
+# Character literal
 'a'
 'c'
 
-# String Literal
+# String literal
 "Hello World!"
 ```
 
 See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language/Tokenization.pm">Lexical Tokenization</a> in SPVM document.
 
-### Get Array Length
+### Getting Array Length
 
-Let's look at the part where the sum of the arrays is calculated. 
+Look at the condition part `@$nums` in the for loop.
 
 ```
 for (my $i = 0; $i < @$nums; $i++) {
@@ -147,27 +138,19 @@ for (my $i = 0; $i < @$nums; $i++) {
 }
 ```
 
-See @$nums.
-
-```
-@$nums
-```
-
-@ is Array Length Operator to get array length.
-
-Unlike Perl, which is context sensitive, The array length operator of SPVM always returns the length of the array.
+`@` is the array length operator to get the length of an array.
 
 ### Increment Operator
 
-Incremental Operator increment the value.
+The incremental operator `++` increments a value by 1.
 
 ```
 $i++
 ```
 
-### Array Access
+### Getting Array Element
 
-Array Access can be done by "->" Arrow Operator.
+The syntax of getting array element gets an element in an array.
 
 ```
 $nums->[$i]
@@ -181,7 +164,7 @@ See the following code.
 $total += $nums->[$i];
 ```
 
-This is same as the following Additon Operator and Assignment Operator.
+This is same as the following the additon operator and the assignment Operator.
 
 ```
 $total = $total + $nums->[$i];
@@ -189,7 +172,7 @@ $total = $total + $nums->[$i];
 
 ### for Statement
 
-Next, see for Statement.
+See the for Statement.
 
 ```
 for (my $i = 0; $i < @$nums; $i++) {
@@ -201,15 +184,15 @@ See also <a href="https://metacpan.org/dist/SPVM/view/lib/SPVM/Document/Language
 
 ### return Statement
 
-At last, return Statement.
+See the return statement.
 
 ```
 return $total;
 ```
 
-## Call SPVM Method from Perl
+## Call SPVM Methods from Perl
 
-Create "sum.pl" file  and write the following code. This is Perl program.
+Create "sum.pl" file and write the following code. This is a Perl program.
 
 ```
 use strict;
