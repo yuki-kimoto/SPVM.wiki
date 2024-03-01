@@ -56,6 +56,10 @@ SPVM Wiki describes various things about the SPVM language.
 - [[MSYS2]]
 - [[Environment]]
 
+## Native Class
+
+- [[CUDA]]
+
 ## All Pages
 
 - [[Array]]
@@ -64,6 +68,7 @@ SPVM Wiki describes various things about the SPVM language.
 - [[CI]]
 - [[Complex]]
 - [[CPAN Modules]]
+- [[CUDA]]
 - [[Environment]]
 - [[FAQ]]
 - [[Floating Point]]
