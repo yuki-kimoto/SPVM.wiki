@@ -1,6 +1,6 @@
 SPVM CPAN modules.
 
-=head2 Essentials
+=head1 CPAN Modules
 
 =over 2
 
@@ -50,14 +50,22 @@ SPVM CPAN modules.
 
 =item * L<HTTP::Minimal|SPVM::HTTP::Minimal>
 
-=item * L<Resource::RE2|SPVM::Resource::RE2>
-
 =item * L<File::Basename|SPVM::File::Basename>
+
+=back
+
+=head2 Resource Modules
+
+=over 2
 
 =item * L<Resource::Zlib|SPVM::Resource::Zlib>
 
 =item * L<Resource::Libpng|SPVM::Resource::Libpng>
 
 =item * L<Resource::SocketUtil|SPVM::Resource::SocketUtil>
+
+=item * L<Resource::RE2|SPVM::Resource::RE2>
+
+=item * L<Resource::UTF8Proc|SPVM::Resource::UTF8Proc>
 
 =back
