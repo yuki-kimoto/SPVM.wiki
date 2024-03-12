@@ -10,7 +10,7 @@ The following is an one liner that dump resource information for the `MyExe` cla
 perl -Mstrict -Mwarnings -MSPVM::Builder::Config::Info -E 'my $info = SPVM::Builder::Config::Info->new(class_name => "MyExe"); for my $class_name (grep { $info->is_resource_loader($_) } @{$info->get_class_names}) { my $config_file = $info->get_config_file($class_name); say "[$class_name]\n# $config_file\n# Loaded Resources:"; for my $resource_name (@{$info->get_config($class_name)->get_resource_names}) { say "#   $resource_name"; } my $config_content = $info->get_config_content($class_name); say "$config_content"; }'
 ```
 
-An output Example:
+An Output Example:
 
 ```
 [MyExe]
