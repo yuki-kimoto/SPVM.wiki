@@ -59,6 +59,7 @@ SPVM Wiki describes various things about the SPVM language.
 ## Native Class
 
 - [[CUDA]]
+- [[Config]]
 
 ## All Pages
 
@@ -67,6 +68,7 @@ SPVM Wiki describes various things about the SPVM language.
 - [[Benchmark]]
 - [[CI]]
 - [[Complex]]
+- [[Config]]
 - [[CPAN Modules]]
 - [[CUDA]]
 - [[Environment]]
