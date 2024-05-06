@@ -33,7 +33,7 @@
 
 ## Highly Experimental CPAN Modules
 
-* <a href="https://github.com/yuki-kimoto/SPVM-HTTP-Minimal">SPVM::HTTP::Minimal</a>
+
 * <a href="https://github.com/yuki-kimoto/SPVM-HTTP-Tiny">SPVM::HTTP::Tiny</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Mozilla-CA">SPVM::Mozilla::CA</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Net-SSLeay">SPVM::Net::SSLeay</a>
@@ -44,5 +44,6 @@
 
 ## Deprecated or removed CPAN modules
 
+* <a href="https://github.com/yuki-kimoto/SPVM-HTTP-Minimal">SPVM::HTTP::Minimal</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Unicode">SPVM::Unicode</a>
 
