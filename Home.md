@@ -53,6 +53,7 @@ SPVM Wiki describes various things about the SPVM language.
 ## FAQ
 
 - [[FAQ]]
+- [[Installation]]
 
 ## OS
 
