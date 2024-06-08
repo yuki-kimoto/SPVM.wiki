@@ -109,3 +109,21 @@ export LC_ALL=C
 ```
 
 This will be fixed in the future Perl release.
+
+#### Installation of Mojolicious failed
+
+```
+t/mojo/daemon.t ............................     # No tests run!
+
+#   Failed test 'No tests run for subtest "Minimal application"'
+#   at t/mojo/daemon.t line 36.
+t/mojo/daemon.t ............................ 1/? IO::Poll::poll not implemented on this architecture at C:\msys64\home\kimot\.cpanm\work\1715129973.17512\Mojolicious-9.36\blib\lib/Mojo/Reactor/Poll.pm line 55.
+# Tests were run but no plan was declared and done_testing() was not seen.
+# Looks like your test exited with 255 just after 1.
+t/mojo/daemon.t ............................ Dubious, test returned 255 (wstat 65280, 0xff00)
+```
+
+See 
+
+https://github.com/mojolicious/mojo/issues/2176
+
