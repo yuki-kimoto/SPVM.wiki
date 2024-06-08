@@ -93,3 +93,19 @@ I still don't know why. However, if I change the codepage to UTF-8, UTF-8 is out
 ```
 chcp.com 65001
 ```
+
+#### Perl Local Warning
+
+In Perl 5.38, the following warning is displayed if `LC_ALL` environment is not set.
+
+```
+Locale 'Japanese_Japan.932' is unsupported, and may crash the interpreter.
+```
+
+Set `LC_ALL` environment variable to `C`.
+
+```
+export LC_ALL=C
+```
+
+This will be fixed in the future Perl release.
