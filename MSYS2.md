@@ -123,6 +123,12 @@ t/mojo/daemon.t ............................ 1/? IO::Poll::poll not implemented 
 t/mojo/daemon.t ............................ Dubious, test returned 255 (wstat 65280, 0xff00)
 ```
 
+Intall the latest IO module.
+
+```
+cpanm IO
+```
+
 See 
 
 https://github.com/mojolicious/mojo/issues/2176
