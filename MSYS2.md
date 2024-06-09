@@ -133,3 +133,7 @@ See
 
 https://github.com/mojolicious/mojo/issues/2176
 
+#### Installation of SPVM failed
+
+See https://github.com/yuki-kimoto/SPVM/wiki/Installation#installation-failure
+
