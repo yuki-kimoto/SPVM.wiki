@@ -41,6 +41,7 @@
 
 ## Not Released CPAN Modules
 
+* <a href="https://github.com/yuki-kimoto/SPVM-R">SPVM::R</a>
 
 ## Deprecated or removed CPAN modules
 
