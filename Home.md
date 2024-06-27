@@ -4,6 +4,10 @@ SPVM Wiki describes various things about the SPVM language.
 
 - [[SPVM Tutorial|Tutorial]]
 
+## Repositories
+
+- [[Repositories]]
+
 ## Recommended Practice
 
 - [[Recommended Practice]]
@@ -11,10 +15,6 @@ SPVM Wiki describes various things about the SPVM language.
 ## Modules
 
 - [[CPAN Modules]]
-
-## Repositories
-
-- [[Repositories]]
 
 ## Development
 
