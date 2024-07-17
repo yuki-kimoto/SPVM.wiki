@@ -70,6 +70,10 @@ SPVM Wiki describes various things about the SPVM language.
 - [[CUDA]]
 - [[Config]]
 
+## IED
+
+- [[IDE]]
+
 ## All Pages
 
 - [[Array]]
@@ -94,3 +98,5 @@ SPVM Wiki describes various things about the SPVM language.
 - [[Tutorial]]
 - [[Utilities]]
 - [[Windows]]
+- [[IDE]]
+
