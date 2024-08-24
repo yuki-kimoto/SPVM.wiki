@@ -287,6 +287,28 @@ my $length = $nums_list->length;
 my $nums = $nums_list->to_array;
 ```
 
+### Hash
+
+<a href="https://metacpan.org/pod/SPVM::Hash">Hash</a> class is a associated array class.
+
+```
+my $person = Hash->new;
+$person->set(name => "Yuki");
+$person->set(age => 30);
+$person->set(height => 173.2);
+
+my $person = Hash->new({name => "Yuki", age => 30, height => 173.2});
+
+my $name = (string)$person->get("name");
+my $name = $person->get_string("name");
+
+my $age = (int)$person->get("age");
+my $age = $person->get_int("age");
+
+my $height = (double)$person->get("height");
+my $height = $person->get_double("height");
+```
+
 ## How To Improve SPVM Performance
 
 ### Method Precompiling
