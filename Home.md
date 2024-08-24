@@ -19,6 +19,7 @@ SPVM Wiki describes various things about the SPVM language.
 ## Development
 
 - [[Development]]
+- [[Document TODO]]
 
 ## Syntax
 
@@ -99,4 +100,4 @@ SPVM Wiki describes various things about the SPVM language.
 - [[Utilities]]
 - [[Windows]]
 - [[IDE]]
-
+- [[Document TODO]]
