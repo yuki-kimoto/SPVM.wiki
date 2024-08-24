@@ -265,6 +265,28 @@ my $api = SPVM::api();
 my $spvm_nums = $api->new_int_array_from_bin($nums_packed);
 my $total_packed = SPVM::MyMath->sum($spvm_nums);
 ```
+
+## Data Structures
+
+### Dynamic Arrays
+
+<a href="https://metacpan.org/pod/SPVM::ByteList">ByteList</a>, <a href="https://metacpan.org/pod/SPVM::ShortList">ShortList</a>, <a href="https://metacpan.org/pod/SPVM::IntList">IntList</a>, <a href="https://metacpan.org/pod/SPVM::LongList">LongList</a>, <a href="https://metacpan.org/pod/SPVM::FloatList">FloatList</a>, <a href="https://metacpan.org/pod/SPVM::DoubleList">DoubleList</a>, <a href="https://metacpan.org/pod/SPVM::StringList">StringList</a>, <a href="https://metacpan.org/pod/SPVM::List">List</a> classes are  dynamic array classes.
+
+```
+use IntList;
+
+my $nums_list = IntList->new([1, 2, 3]);
+
+$nums_list->push(4);
+$nums_list->unshift(0);
+my $last = $nums_list->pop;
+my $first = $nums_list->shift;
+
+my $length = $nums_list->length;
+
+my $nums = $nums_list->to_array;
+```
+
 ## How To Improve SPVM Performance
 
 ### Method Precompiling
