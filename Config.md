@@ -2,12 +2,10 @@
 
 ## How to dump resource information
 
-Use methods in the `SPVM::Builder::Config::Info` class.
-
-The following is an one liner that dump resource information for the `MyExe` class.
+### Use spvmcc --resource-info option
 
 ```
-perl -Mstrict -Mwarnings -MSPVM::Builder::Config::Info -E 'my $info = SPVM::Builder::Config::Info->new(class_name => "MyExe"); for my $class_name (grep { $info->is_resource_loader($_) } @{$info->get_class_names}) { my $config_file = $info->get_config_file($class_name); say "[$class_name]\n# $config_file\n# Loaded Resources:"; for my $resource_name (@{$info->get_config($class_name)->get_resource_names}) { say "#   $resource_name"; } my $config_content = $info->get_config_content($class_name); say "$config_content"; }'
+spvmcc -I lib/SPVM --resource-info myapp.spvm
 ```
 
 An Output Example:
@@ -94,3 +92,15 @@ $config->use_resource('Fn::Resource');
 
 $config;
 ```
+
+### Command Line Utilities
+
+Use methods in the `SPVM::Builder::Config::Info` class.
+
+The following is an one liner that dump resource information for the `MyExe` class.
+
+```
+perl -Mstrict -Mwarnings -MSPVM::Builder::Config::Info -E 'my $info = SPVM::Builder::Config::Info->new(class_name => "MyExe"); for my $class_name (grep { $info->is_resource_loader($_) } @{$info->get_class_names}) { my $config_file = $info->get_config_file($class_name); say "[$class_name]\n# $config_file\n# Loaded Resources:"; for my $resource_name (@{$info->get_config($class_name)->get_resource_names}) { say "#   $resource_name"; } my $config_content = $info->get_config_content($class_name); say "$config_content"; }'
+```
+
+
