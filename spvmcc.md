@@ -4,7 +4,7 @@ If you got segmentation fault from C<spvmcc> command, you can debug it in the SP
 
 ```
 # Original command
-spvmcc -o t/.spvm_build/spvm-engine -I lib/SPVM -I t/lib/SPVM Engine && t/.spvm_build/spvm-engine
+spvmcc -o t/.spvm_build/spvm-engine -I lib/SPVM -I t/lib/SPVM t/lib/SPVM/Engine.spvm && t/.spvm_build/spvm-engine
 ```
 
 You change your current directory to the `SPVM` repository.
@@ -18,5 +18,5 @@ And change the original command to the following one.
 ```
 Perl Makeifle.PL
 
-make && perl -Mblib blib/script/spvmcc -o ../SPVM-Eg/t/.spvm_build/spvm-engine -I ../SPVM-Eg/lib/SPVM -I ../SPVM-Eg/t/lib/SPVM Engine && ../SPVM-Eg/t/.spvm_build/spvm-engine
+make && perl -Mblib blib/script/spvmcc -o ../SPVM-Eg/t/.spvm_build/spvm-engine -I ../SPVM-Eg/lib/SPVM -I ../SPVM-Eg/t/lib/SPVM ../SPVM-Eg/t/lib/SPVM/Engine.spvm && ../SPVM-Eg/t/.spvm_build/spvm-engine
 ```
