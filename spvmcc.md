@@ -1,4 +1,4 @@
-# spvmcc Debugging in The SPVM Repository
+## spvmcc Debugging in The SPVM Repository
 
 If you got segmentation fault from C<spvmcc> command, you can debug it in the SPVM repository.
 
@@ -20,3 +20,7 @@ Perl Makeifle.PL
 
 make && perl -Mblib blib/script/spvmcc -o ../SPVM-Eg/t/.spvm_build/spvm-engine -I ../SPVM-Eg/lib/SPVM -I ../SPVM-Eg/t/lib/SPVM ../SPVM-Eg/t/lib/SPVM/Engine.spvm && ../SPVM-Eg/t/.spvm_build/spvm-engine
 ```
+
+## How to dump resource information
+
+See [[Config]] "How to dump resource information".
