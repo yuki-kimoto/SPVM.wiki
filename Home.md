@@ -55,6 +55,10 @@ SPVM Wiki describes various things about the SPVM language.
 
 - [[Thread Safety]]
 
+## Sockets
+
+- [[Sockets]]
+
 ## FAQ
 
 - [[FAQ]]
