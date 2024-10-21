@@ -41,6 +41,8 @@
 
 ## Not Released CPAN Modules
 
+* <a href="https://github.com/yuki-kimoto/SPVM-Net-DNS-Native">SPVM::Net::DNS::Native</a>
+
 ## Deprecated or removed CPAN modules
 
 * <a href="https://github.com/yuki-kimoto/SPVM-HTTP-Minimal">SPVM::HTTP::Minimal</a>
