@@ -30,10 +30,11 @@
 * <a href="https://github.com/yuki-kimoto/SPVM-Encode">SPVM::Encode</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Unicode-Normalize">SPVM::Unicode::Normalize</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Resource-Utf8proc">SPVM::Resource::Utf8proc</a>
+* <a href="https://github.com/yuki-kimoto/SPVM-Net-DNS-Native">SPVM::Net::DNS::Native</a>
+* <a href="https://github.com/yuki-kimoto/SPVM-R">SPVM::R</a>
 
 ## Highly Experimental CPAN Modules
 
-* <a href="https://github.com/yuki-kimoto/SPVM-R">SPVM::R</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-HTTP-Tiny">SPVM::HTTP::Tiny</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Mozilla-CA">SPVM::Mozilla::CA</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Net-SSLeay">SPVM::Net::SSLeay</a>
@@ -41,7 +42,6 @@
 
 ## Not Released CPAN Modules
 
-* <a href="https://github.com/yuki-kimoto/SPVM-Net-DNS-Native">SPVM::Net::DNS::Native</a>
 
 ## Deprecated or removed CPAN modules
 
