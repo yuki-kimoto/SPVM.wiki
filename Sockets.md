@@ -5,7 +5,9 @@
 That's probably because you forgot to ignore `SIGPIPE`.
 
 ```
-Sys::Signal->signal(SIGNAL->SIGPIPE, Sys::Signal->SIG_IGN);
+unless (Sys::OS->is_windows) {
+  Sys::Signal->signal(SIGNAL->SIGPIPE, Sys::Signal->SIG_IGN);
+}
 ```
 
 See also the following topic.
