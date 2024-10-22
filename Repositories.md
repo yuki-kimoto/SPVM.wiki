@@ -42,6 +42,7 @@
 
 ## Not Released CPAN Modules
 
+* <a href="https://github.com/yuki-kimoto/SPVM-IO-Socket-SSL">SPVM::IO::Socket::SSL</a>
 
 ## Deprecated or removed CPAN modules
 
