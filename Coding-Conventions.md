@@ -73,3 +73,20 @@ class Regex {
 }
 ```
 
+If you want to create a constructor method that has different arguments, use `_with_` suffix.
+
+```
+class Regex {
+  static method new_with_options : Regex ($options : object[] = undef) {
+  
+  }
+}
+```
+
+```
+class Native::MethodCall {
+  static method new_with_env_stack : Regex ($env : Native::Env, $stack : Native::Stack) {
+  
+  }
+}
+```
