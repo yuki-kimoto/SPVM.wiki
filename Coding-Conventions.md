@@ -45,5 +45,31 @@ method foo : void () {
 }
 ```
 
+## Constructor Names and Its Arguments
 
+A constructor name is `new`. The arguments are a value of `object[]` type or any type of arguments depending on the frequency of use.
+
+```
+class IO::Socket::IP {
+  static method new : IO::Socket::IP ($options : object[] = undef) {
+  
+  }
+}
+```
+
+```
+class Point {
+  static method new : Point ($x : int = 0, $y : int = 0) {
+  
+  }
+}
+```
+
+```
+class Regex {
+  static method new : Regex ($pattern : string) {
+  
+  }
+}
+```
 
