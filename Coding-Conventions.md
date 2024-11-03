@@ -1,6 +1,6 @@
 This topic describes coding convension for the SPVM programming language.
 
-If you follow these coding convension you receive the benefits of common consciousness.
+If you follow these coding convension, you receive the benefits of common consciousness.
 
 ## Method Names
 
