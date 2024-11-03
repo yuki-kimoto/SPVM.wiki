@@ -64,6 +64,10 @@ SPVM Wiki describes various things about the SPVM language.
 - [[FAQ]]
 - [[Installation]]
 
+## Coding Conventions
+
+- [[Coding Conventions]]
+
 ## OS
 
 - [[Windows]]
