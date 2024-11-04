@@ -90,3 +90,28 @@ class Native::MethodCall {
   }
 }
 ```
+
+## Native Method Implementation
+
+Declare `error_id` variable setting to 0..
+
+And get arguments from `stack` at the beginning.
+
+```
+
+int32_t SPVM__Native__MethodCall__new_method_with_env_stack_common(SPVM_ENV* env, SPVM_VALUE* stack, int32_t method_call_type) {
+  
+  int32_t error_id = 0;
+  
+  void* obj_self_env = stack[0].oval;
+  
+  void* obj_self_stack = stack[1].oval;
+  
+  // ...
+
+  return 0;
+}
+```
+
+
+
