@@ -95,7 +95,7 @@ class Native::MethodCall {
 
 Declare `error_id` variable setting to 0..
 
-And get arguments from `stack` at the beginning.
+And get arguments from `stack` at the beginning. This is because the values on stack are changed for method calls.
 
 ```
 
