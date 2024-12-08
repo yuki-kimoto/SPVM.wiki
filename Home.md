@@ -74,6 +74,10 @@ SPVM Wiki describes various things about the SPVM language.
 - [[MSYS2]]
 - [[Environment]]
 
+## GUI Applications
+
+- [[Mac GUI Applications]]
+
 ## Native Class
 
 - [[CUDA]]
