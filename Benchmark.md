@@ -77,7 +77,7 @@ use SPVM 'MyMathNative';
 my $bench_count = 10000;
 my $loop_count = 100000;
 my $result = timethese($bench_count, {
-  perl5_28_sum => sub {
+  perl_sum => sub {
     perl_sum($loop_count);
   },
   spvm_sum => sub {
@@ -103,6 +103,7 @@ sub perl_sum {
   
   return $total;
 }
+
 ```
 
 **SPVM/MyMath.spvm**
