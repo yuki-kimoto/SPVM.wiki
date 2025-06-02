@@ -45,8 +45,6 @@ spvm_sum     24390/s       11846%    6424%                  2%              --
 
 ### Benchmark program
 
-**benchmark-synopsys.pl**
-
 At first, set an environment variable for a build directory.
 
 ```
