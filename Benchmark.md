@@ -149,11 +149,6 @@ class MyMathNative {
 **SPVM/MyMathNative.config**
 
 ```
-use strict;
-use warnings;
-
-use SPVM::Builder::Config;
-
 my $config = SPVM::Builder::Config->new_gnu99(file => __FILE__);
 
 $config;
