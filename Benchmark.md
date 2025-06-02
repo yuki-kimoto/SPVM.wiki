@@ -96,9 +96,6 @@ sub perl_sum {
   
   return $total;
 }
-
-
-
 ```
 
 **SPVM/MyMath.spvm**
@@ -129,7 +126,6 @@ class MyMath {
   native static method spvm_sum_native : int ($loop_count : int);
   
 }
-
 ```
 
 **SPVM/MyMath.config**
@@ -158,5 +154,4 @@ int32_t SPVM__MyMath__spvm_sum_native(SPVM_ENV* env, SPVM_VALUE* stack) {
   
   return 0;
 }
-
 ```
