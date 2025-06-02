@@ -47,6 +47,14 @@ spvm_sum     24390/s       11846%    6424%                  2%              --
 
 **benchmark-synopsys.pl**
 
+At first, set an environment variable for a build directory.
+
+```
+export SPVM_BUILD_DIR=~/.spvm_build
+```
+
+**benchmark-synopsys.pl**
+
 ```
 use strict;
 use warnings;
