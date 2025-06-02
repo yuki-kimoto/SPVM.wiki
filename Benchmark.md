@@ -146,7 +146,7 @@ class MyMathNative {
 }
 ```
 
-**SPVM/MyMath.config**
+**SPVM/MyMathNative.config**
 
 ```
 use strict;
@@ -164,7 +164,7 @@ $config;
 ```
 #include "spvm_native.h"
 
-int32_t SPVM__SPVM__MyMathNative__spvm_sum(SPVM_ENV* env, SPVM_VALUE* stack) {
+int32_t SPVM__MyMathNative__spvm_sum(SPVM_ENV* env, SPVM_VALUE* stack) {
   
   int32_t loop_count = stack[0].ival;
 
