@@ -124,8 +124,8 @@ class MyMath {
 **SPVM/MyMathPrecompile.spvm**
 
 ```
-class MyMathPrecompile : precompile {
-  static method spvm_sum : int ($loop_count : int) {
+class MyMathPrecompile {
+  precompile static method spvm_sum : int ($loop_count : int) {
     
     my $total = 0;
     for (my $i = 0; $i < $loop_count; $i++) {
