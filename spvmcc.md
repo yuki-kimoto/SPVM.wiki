@@ -24,3 +24,20 @@ make && perl -Mblib blib/script/spvmcc -o ../SPVM-Eg/t/.spvm_build/spvm-engine -
 ## How to dump resource information
 
 See [[Config]] "How to dump resource information".
+
+## FAQ
+
+### Why does the spvmcc command require library linking and resource loading when generating an executable file?
+
+When generating an executable file using the spvmcc command, if you are using classes that depend on resources or libraries, you must specify them in the configuration file.
+
+```
+my $config = SPVM::Builder::Config::Exe->new;
+
+# my @libs = ("foo", "bar");
+
+# $config->add_lib(@libs);
+$config->use_resource('Resource::SocketUtil');
+
+$config;
+```
