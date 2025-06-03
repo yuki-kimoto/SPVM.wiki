@@ -35,9 +35,15 @@ When generating an executable file using the spvmcc command, if you are using cl
 my $config = SPVM::Builder::Config::Exe->new;
 
 # my @libs = ("foo", "bar");
-
 # $config->add_lib(@libs);
+
 $config->use_resource('Resource::SocketUtil');
 
 $config;
 ```
+
+When running a program using the ``spvm`` command, the native functions in each class is compiled and linked to a shared library (.so, .dll) and they are safely isolated. Duplicated loadings of libraries and resources are permitted.
+
+However, when running using ``spvmcc`` command, since a single executable file is generated, they are not safely isolated. If there are duplicated loadings of libraries and resources, object file collisions will occur.
+
+For this reason, when generating an executable file using spvmcc command, you must manually write loadings of libraries and resources.
