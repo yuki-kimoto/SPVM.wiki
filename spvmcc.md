@@ -47,3 +47,9 @@ When running a program using the ``spvm`` command, the native functions in each 
 However, when running using ``spvmcc`` command, since a single executable file is generated, they are not safely isolated. If there are duplicated loadings of libraries and resources, object file collisions will occur.
 
 For this reason, when generating an executable file using spvmcc command, you must manually write loadings of libraries and resources.
+
+If you want to know dependent resources, use the following command.
+
+```
+spvmdeps --resource-info myapp.spvm
+```
