@@ -55,8 +55,6 @@ Examples:
 ```
 my $config = SPVM::Builder::Config::Exe->new;
 
-$config->cc('gcc');
-
 if ($^O eq 'MSWin32') {
   $config->add_static_lib('stdc++', 'winpthread', 'gcc');
 }
