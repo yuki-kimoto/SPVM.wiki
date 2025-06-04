@@ -48,6 +48,29 @@ However, when running using ``spvmcc`` command, since a single executable file i
 
 For this reason, when generating an executable file using spvmcc command, you must manually write loadings of libraries and resources.
 
+Examples:
+
+``myapp.config``
+
+```
+my $config = SPVM::Builder::Config::Exe->new;
+
+$config->cc('gcc');
+
+if ($^O eq 'MSWin32') {
+  $config->add_static_lib('stdc++', 'winpthread', 'gcc');
+}
+else {
+  $config->add_lib('stdc++');
+}
+
+$config->add_ldflag('-pthread');
+
+$config->use_resource('Resource::SocketUtil');
+
+$config;
+```
+
 If you want to know dependent resources, use the following command.
 
 ```
