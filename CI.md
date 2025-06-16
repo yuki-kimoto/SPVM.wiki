@@ -9,8 +9,8 @@ curl https://raw.githubusercontent.com/yuki-kimoto/SPVM/master/.github/workflows
 # linux-ubuntu-latest-32bit
 curl https://raw.githubusercontent.com/yuki-kimoto/SPVM/master/.github/workflows/linux-ubuntu-latest-32bit.yml > .github/workflows/linux-ubuntu-latest-32bit.yml
 
-# linux-ubuntu-latest-perl-5.8.9
-curl https://raw.githubusercontent.com/yuki-kimoto/SPVM/master/.github/workflows/linux-ubuntu-latest-perl-5.8.9.yml > .github/workflows/linux-ubuntu-latest-perl-5.8.9.yml
+# linux-ubuntu-latest-perl-v5.20.3
+curl https://raw.githubusercontent.com/yuki-kimoto/SPVM/master/.github/workflows/linux-ubuntu-latest-perl-v5.20.3.yml > .github/workflows/linux-ubuntu-latest-perl-v5.20.3.yml
 
 # macos-latest
 curl https://raw.githubusercontent.com/yuki-kimoto/SPVM/master/.github/workflows/macos-latest.yml > .github/workflows/macos-latest.yml
