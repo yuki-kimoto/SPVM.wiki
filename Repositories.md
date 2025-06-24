@@ -32,17 +32,18 @@
 * <a href="https://github.com/yuki-kimoto/SPVM-Resource-Utf8proc">SPVM::Resource::Utf8proc</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Net-DNS-Native">SPVM::Net::DNS::Native</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-R">SPVM::R</a>
+* <a href="https://github.com/yuki-kimoto/SPVM-Net-SSLeay">SPVM::Net::SSLeay</a>
+* <a href="https://github.com/yuki-kimoto/SPVM-Mozilla-CA">SPVM::Mozilla::CA</a>
+* <a href="https://github.com/yuki-kimoto/SPVM-IO-Socket-SSL">SPVM::IO::Socket::SSL</a>
 
 ## Highly Experimental CPAN Modules
 
+* <a href="https://github.com/yuki-kimoto/SPVM-Mojolicious">SPVM::Mojolicious</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-HTTP-Tiny">SPVM::HTTP::Tiny</a>
-* <a href="https://github.com/yuki-kimoto/SPVM-Mozilla-CA">SPVM::Mozilla::CA</a>
-* <a href="https://github.com/yuki-kimoto/SPVM-Net-SSLeay">SPVM::Net::SSLeay</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Eg">SPVM::Eg</a>
 
 ## Not Released CPAN Modules
 
-* <a href="https://github.com/yuki-kimoto/SPVM-IO-Socket-SSL">SPVM::IO::Socket::SSL</a>
 
 ## Deprecated or removed CPAN modules
 
