@@ -41,6 +41,7 @@
 * <a href="https://github.com/yuki-kimoto/SPVM-Mojolicious">SPVM::Mojolicious</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-HTTP-Tiny">SPVM::HTTP::Tiny</a>
 * <a href="https://github.com/yuki-kimoto/SPVM-Eg">SPVM::Eg</a>
+* <a href="https://github.com/yuki-kimoto/SPVM-Compress-Raw-Zlib">SPVM::Compress::Raw::Zlib</a>
 
 ## Not Released CPAN Modules
 
