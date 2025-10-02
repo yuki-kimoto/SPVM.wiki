@@ -48,8 +48,6 @@ SPVM CPAN modules.
 
 =item * L<MIME::Base64|SPVM::MIME::Base64>
 
-=item * L<HTTP::Minimal|SPVM::HTTP::Minimal>
-
 =item * L<File::Basename|SPVM::File::Basename>
 
 =back
