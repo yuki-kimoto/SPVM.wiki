@@ -1,6 +1,6 @@
-## Install Strawberry Perl, Git, and Visual Studio Build Tools
-
 A guide to building Windows applications with Strawberry Perl, spvmcc, and Visual Studio.
+
+## Install Strawberry Perl, Git, and Visual Studio Build Tools
 
 On Windows Power Shell:
 
