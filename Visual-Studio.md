@@ -33,7 +33,7 @@ git config --global core.autocrlf false
 git config --global core.quotepath false
 ```
 
-## How to find Straberry Perl on Windows
+## How to use Straberry Perl on Git Bash
 
 On Git Bash:
 
@@ -47,43 +47,44 @@ The following instructions assume that your Perl executable is located at:
 /c/Strawberry/perl/bin/perl.exe
 ```
 
-If your environment is different, please set the `STRAWBERRY_PERL_EXE` environment variable to your specific path:
+Add Strawberry Perl `bin` directory to the head of `PATH` environment variable.
 
 ```
-export STRAWBERRY_PERL_EXE="/your/custom/path/to/perl.exe"
+echo 'export PATH="/c/Strawberry/perl/bin:$PATH"' >> ~/.bashrc
+
+source ~/.bashrc
 ```
 
-## Generating Commands to Execute Strawberry Perl on Git Bash
+Check Perl version.
 
 ```
-cat << 'EOF' > ./win && chmod +x ./win
-#!/bin/bash
-
-# Use STRAWBERRY_PERL_EXE if set, otherwise use default path
-PERL_EXE="${STRAWBERRY_PERL_EXE:-/c/Strawberry/perl/bin/perl.exe}"
-
-# Extract base directory (e.g., /c/Strawberry)
-# Assumption: bin/perl.exe is 2 levels deep from the perl directory
-BASE_DIR=$(dirname "$(dirname "$(dirname "$PERL_EXE")")")
-
-# Construct Strawberry Perl paths
-STRAWBERRY_PATHS="$BASE_DIR/perl/site/bin:$BASE_DIR/perl/bin:$BASE_DIR/c/bin"
-
-# Prioritize paths and execute command
-PATH="$STRAWBERRY_PATHS:$PATH" "$@"
-EOF
+perl -v
 ```
 
-You can use perl and commands on Strawberry Perl.
+Output Example:
 
 ```
-./win perl -v
+Summary of my perl5 (revision 5 version 42 subversion 0) configuration:
 
-./win cpanm -v SPVM
+  Platform:
+    osname=MSWin32
+    osvers=10.0.26100.4652
+    archname=MSWin32-x64-multi-thread
+    uname='Win32 strawberry-perl 5.42.0.1 # 05:37:25 Fri August 01 2025 x64'
+```
 
-./win spvm myapp.spvm
+Install SPVM.
 
-./win spvmcc myapp.spvm
+```
+cpanm -v SPVM
+```
+
+Check `spvm` and `spvmcc`.
+
+```
+spvm -v
+
+spvmcc -v
 ```
 
 ## How to Find Microsoft Visual C++ Compiler
