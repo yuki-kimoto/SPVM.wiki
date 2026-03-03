@@ -60,7 +60,7 @@ winget install --id Microsoft.VisualStudio.2022.BuildTools --exact --override "-
 winget list --id Microsoft.VisualStudio.2022.BuildTools --exact
 ```
 
-### Git settings
+### Git Settings
 
 On Git Bash:
 
@@ -72,3 +72,51 @@ git config --global core.autocrlf false
 git config --global core.quotepath false
 ```
 
+### How to find Straberry Perl on Windows
+
+On Git Bash:
+
+```
+find /c -maxdepth 6 -name perl.exe 2>/dev/null
+```
+
+The following instructions assume that your Perl executable is located at:
+
+```
+/c/Strawberry/perl/bin/perl.exe
+```
+
+If your environment is different, please set the `STRAWBERRY_PERL_EXE` environment variable to your specific path:
+
+```
+export STRAWBERRY_PERL_EXE="/your/custom/path/to/perl.exe"
+```
+
+### Generating Commands to Execute Strawberry Perl on Git Bash
+
+```
+cat << 'EOF' > ./win && chmod +x ./win
+#!/bin/bash
+
+# Use STRAWBERRY_PERL_EXE if set, otherwise use default path
+PERL_EXE="${STRAWBERRY_PERL_EXE:-/c/Strawberry/perl/bin/perl.exe}"
+
+# Extract base directory (e.g., /c/Strawberry)
+# Assumption: bin/perl.exe is 2 levels deep from the perl directory
+BASE_DIR=$(dirname "$(dirname "$(dirname "$PERL_EXE")")")
+
+# Construct Strawberry Perl paths
+STRAWBERRY_PATHS="$BASE_DIR/perl/site/bin:$BASE_DIR/perl/bin:$BASE_DIR/c/bin"
+
+# Prioritize paths and execute command
+PATH="$STRAWBERRY_PATHS:$PATH" "$@"
+EOF
+```
+
+You can use perl and commands on Strawberry Perl.
+
+```
+./win perl -v
+
+./win cpanm -v SPVM
+```
