@@ -124,3 +124,32 @@ You can use perl and commands on Strawberry Perl.
 
 ./win spvmcc myapp.spvm
 ```
+
+### How to Find Microsoft Visual C++ Compiler
+
+```
+find "/c/Program Files/Microsoft Visual Studio" "/c/Program Files (x86)/Microsoft Visual Studio" -name cl.exe 2>/dev/null | \
+perl -e '
+    # Get architecture (e.g., x86_64, aarch64)
+    $arch = `uname -m`; chomp $arch;
+    
+    # Map uname to MSVC path string
+    $target = ($arch =~ /x86_64/) ? "Hostx64/x64" : 
+              ($arch =~ /aarch64/) ? "Hostarm64/arm64" : "Hostx86/x86";
+
+    while(<>) {
+        if (index($_, $target) != -1) {
+            # Convert to Windows path and print first match
+            s|^/([a-z])/|$1:/|i; s|/|\\|g; print; exit;
+        }
+    }
+'
+```
+
+Ouput Example:
+
+```
+c:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe
+```
+
+
