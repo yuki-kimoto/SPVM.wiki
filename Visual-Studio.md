@@ -51,7 +51,17 @@ Add Strawberry Perl `bin` directory to the head of `PATH` environment variable.
 
 ```
 echo 'export PATH="/c/Strawberry/perl/bin:$PATH"' >> ~/.bashrc
+```
 
+Add `make` alias for `gmake`.
+
+```
+echo "alias make='gmake'" >> ~/.bashrc
+```
+
+Reflect `~/.bashrc`:
+
+```
 source ~/.bashrc
 ```
 
