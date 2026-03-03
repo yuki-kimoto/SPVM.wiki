@@ -39,7 +39,9 @@ SPVM supports MinGW v8.1.0+. Otherwise the tests prints warnings.
 
 A guide to building Windows applications with Strawberry Perl, spvmcc, and Visual Studio.
 
-### Windows PowerShell
+### Install Strawberry Perl, Git, and Visual Studio Build Tools
+
+On Windows Power Shell:
 
 ```
 # Update winget sources
@@ -58,12 +60,13 @@ winget install --id Microsoft.VisualStudio.2022.BuildTools --exact --override "-
 winget list --id Microsoft.VisualStudio.2022.BuildTools --exact
 ```
 
-### Git Bash
+On Git Bash:
 
 ```
 # Disable automatic CRLF conversion to keep line endings as-is
 git config --global core.autocrlf false
 
-git config --global core.quotepath false
 # Prevent Git from quoting non-ASCII filenames in the output
+git config --global core.quotepath false
 ```
+
