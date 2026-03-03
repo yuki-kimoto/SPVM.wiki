@@ -58,3 +58,12 @@ winget install --id Microsoft.VisualStudio.2022.BuildTools --exact --override "-
 winget list --id Microsoft.VisualStudio.2022.BuildTools --exact
 ```
 
+### Git Bash
+
+```
+# Disable automatic CRLF conversion to keep line endings as-is
+git config --global core.autocrlf false
+
+git config --global core.quotepath false
+# Prevent Git from quoting non-ASCII filenames in the output
+```
