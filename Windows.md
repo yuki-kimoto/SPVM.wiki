@@ -119,4 +119,8 @@ You can use perl and commands on Strawberry Perl.
 ./win perl -v
 
 ./win cpanm -v SPVM
+
+./win spvm myapp.spvm
+
+./win spvmcc myapp.spvm
 ```
