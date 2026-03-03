@@ -97,11 +97,13 @@ spvm -v
 spvmcc -v
 ```
 
-## How to Find Microsoft Visual C++ Compiler
+## How to Get Visual Studio Information
+
+### How to Find Microsoft Visual C++ Compiler
 
 ```
 find "/c/Program Files/Microsoft Visual Studio" "/c/Program Files (x86)/Microsoft Visual Studio" -name cl.exe 2>/dev/null | \
-perl -e '
+/bin/perl -e '
     # Get architecture (e.g., x86_64, aarch64)
     $arch = `uname -m`; chomp $arch;
     
@@ -124,14 +126,17 @@ Ouput Example:
 c:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe
 ```
 
-## How to Get Environment Variables Microsoft Visual C++ Compiler Sets
+### How to Get Environment Variables for Microsoft Visual C++ Compiler
 
 ```
 export MSVC_CC_LONG='C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe'
 
-export MSVC_CC=$(perl -MWin32 -e "print Win32::GetShortPathName(q($MSVC_CC_LONG))")
+export MSVC_CC=$(/bin/perl -MWin32 -e "print Win32::GetShortPathName(q($MSVC_CC_LONG))")
 
-export VCVARS=$(echo "$MSVC_CC" | perl -pe 's|VC\\Tools\\MSVC\\.*|VC\\Auxiliary\\Build\\vcvarsall.bat|i')
+export VCVARS=$(echo "$MSVC_CC" | /bin/perl -pe 's|VC\\Tools\\MSVC\\.*|VC\\Auxiliary\\Build\\vcvarsall.bat|i')
+
+env MSYS2_ARG_CONV_EXCL="*" cmd.exe /c "$VCVARS x64 && set" | grep -iE "^(INCLUDE|LIB|LIBPATH|PATH|DevEnvDir|ExtensionSdkDir|FrameworkDir|FrameworkVersion|UCRTVersion|UniversalCRTSdkDir|VCINSTALLDIR|VCToolsInstallDir|WindowsSdk|WindowsSDKVersion)="
+
 ```
 
 Output Examples:
