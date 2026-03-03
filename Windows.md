@@ -152,4 +152,31 @@ Ouput Example:
 c:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe
 ```
 
+### How to Get Environment Variables Microsoft Visual C++ Compiler Sets
+
+```
+export MSVC_CC_LONG='C:\Program Files (x86)\Microsoft Visual Studio\2022\BuildTools\VC\Tools\MSVC\14.44.35207\bin\Hostx64\x64\cl.exe'
+
+export MSVC_CC=$(perl -MWin32 -e "print Win32::GetShortPathName(q($MSVC_CC_LONG))")
+
+export VCVARS=$(echo "$MSVC_CC" | perl -pe 's|VC\\Tools\\MSVC\\.*|VC\\Auxiliary\\Build\\vcvarsall.bat|i')
+```
+
+Output Examples:
+
+```
+DevEnvDir=C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\IDE\
+ExtensionSdkDir=C:\Program Files (x86)\Microsoft SDKs\Windows Kits\10\ExtensionSDKs
+FrameworkDir=C:\Windows\Microsoft.NET\Framework64\
+FrameworkVersion=v4.0.30319
+INCLUDE=C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\Tools\MSVC\14.44.35207\include;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\Auxiliary\VS\include;C:\Program Files (x86)\Windows Kits\10\include\10.0.26100.0\ucrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\um;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\shared;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\winrt;C:\Program Files (x86)\Windows Kits\10\\include\10.0.26100.0\\cppwinrt
+LIB=C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\Tools\MSVC\14.44.35207\lib\x64;C:\Program Files (x86)\Windows Kits\10\lib\10.0.26100.0\ucrt\x64;C:\Program Files (x86)\Windows Kits\10\\lib\10.0.26100.0\\um\x64
+LIBPATH=C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\Tools\MSVC\14.44.35207\lib\x64;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\Tools\MSVC\14.44.35207\lib\x86\store\references;C:\Program Files (x86)\Windows Kits\10\UnionMetadata\10.0.26100.0;C:\Program Files (x86)\Windows Kits\10\References\10.0.26100.0;C:\Windows\Microsoft.NET\Framework64\v4.0.30319
+PATH=C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\Tools\MSVC\14.44.35207\bin\HostX64\x64;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\IDE\VC\VCPackages;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\IDE\CommonExtensions\Microsoft\TestWindow;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\MSBuild\Current\bin\Roslyn;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Team Tools\DiagnosticsHub\Collector;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\IDE\Extensions\Microsoft\CodeCoverage.Console;C:\Program Files (x86)\Windows Kits\10\bin\10.0.26100.0\\x64;C:\Program Files (x86)\Windows Kits\10\bin\\x64;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\\MSBuild\Current\Bin\amd64;C:\Windows\Microsoft.NET\Framework64\v4.0.30319;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\IDE\;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\Tools\;C:\Users\kimot\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\local\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\usr\bin;C:\Program Files\Git\mingw64\bin;C:\Program Files\Git\usr\bin;C:\Users\kimot\bin;C:\WINDOWS\system32;C:\WINDOWS;C:\WINDOWS\System32\Wbem;C:\WINDOWS\System32\WindowsPowerShell\v1.0;C:\WINDOWS\System32\OpenSSH;C:\Strawberry\c\bin;C:\Strawberry\perl\site\bin;C:\Strawberry\perl\bin;C:\Program Files\Git\cmd;C:\Users\kimot\AppData\Local\Microsoft\WindowsApps;C:\Program Files\Git\usr\bin\vendor_perl;C:\Program Files\Git\usr\bin\core_perl;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\IDE\CommonExtensions\Microsoft\CMake\CMake\bin;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\IDE\CommonExtensions\Microsoft\CMake\Ninja;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\Common7\IDE\VC\Linux\bin\ConnectionManagerExe;C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\vcpkg
+UCRTVersion=10.0.26100.0
+UniversalCRTSdkDir=C:\Program Files (x86)\Windows Kits\10\
+VCINSTALLDIR=C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\
+VCToolsInstallDir=C:\PROGRA~2\MICROS~2\2022\BUILDT~1\VC\Tools\MSVC\14.44.35207\
+WindowsSDKVersion=10.0.26100.0\
+```
 
