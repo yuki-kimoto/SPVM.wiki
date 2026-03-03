@@ -60,6 +60,8 @@ winget install --id Microsoft.VisualStudio.2022.BuildTools --exact --override "-
 winget list --id Microsoft.VisualStudio.2022.BuildTools --exact
 ```
 
+### Git settings
+
 On Git Bash:
 
 ```
