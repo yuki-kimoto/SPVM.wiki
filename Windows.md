@@ -35,4 +35,26 @@ SPVM supports MinGW v8.1.0+. Otherwise the tests prints warnings.
   at t/02_vm/lib/SPVM/TestCase/TypeConversion.spvm line 672
 ```
 
+## Visual Studio
+
+A guide to building Windows applications with Strawberry Perl, spvmcc, and Visual Studio.
+
+### Windows PowerShell
+
+```
+# Update winget sources
+winget source update
+
+# Install Strawberry Perl
+winget install --id StrawberryPerl.StrawberryPerl --exact --accept-source-agreements
+winget list --id StrawberryPerl.StrawberryPerl --exact
+
+# Install Git
+winget install --id Git.Git --exact --accept-source-agreements
+winget list --id Git.Git --exact
+
+# Install Visual Studio 2022 Build Tools
+winget install --id Microsoft.VisualStudio.2022.BuildTools --exact --override "--add Microsoft.VisualStudio.Workload.VCTools --includeRecommended --passive"
+winget list --id Microsoft.VisualStudio.2022.BuildTools --exact
+```
 
