@@ -59,6 +59,12 @@ Add `make` alias for `gmake`.
 echo "alias make='gmake'" >> ~/.bashrc
 ```
 
+Add alias for perldoc.
+
+```
+echo "alias perldoc='perldoc.bat'" >> ~/.bashrc
+```
+
 Reflect `~/.bashrc`:
 
 ```
