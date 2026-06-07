@@ -27,3 +27,10 @@ Output result:
 ```
 export PATH="$PATH:/c/Program Files (x86)/Windows Kits/10/Debuggers/x64"
 ```
+
+## Run cdb for a program
+
+```
+cdb perl -Mblib t/06_module/Fn.t
+```
+
