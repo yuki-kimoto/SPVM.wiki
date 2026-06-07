@@ -22,3 +22,8 @@ Output result:
 /c/Program Files (x86)/Windows Kits/10/Debuggers/x86/cdb.exe
 ```
 
+## Add cdb directory to PATH
+
+```
+export PATH="$PATH:/c/Program Files (x86)/Windows Kits/10/Debuggers/x64"
+```
