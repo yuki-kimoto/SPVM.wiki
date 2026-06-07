@@ -8,4 +8,17 @@ https://learn.microsoft.com/en-us/windows/apps/windows-sdk/downloads
 
 Click the installer. Check only "Debugging Tools for Windows". Click "Install".
 
+## Search cdb command
+
+```
+$ find /c -name "cdb.exe" 2>/dev/null
+```
+
+Output result:
+
+```
+/c/Program Files (x86)/Windows Kits/10/Debuggers/arm64/cdb.exe
+/c/Program Files (x86)/Windows Kits/10/Debuggers/x64/cdb.exe
+/c/Program Files (x86)/Windows Kits/10/Debuggers/x86/cdb.exe
+```
 
