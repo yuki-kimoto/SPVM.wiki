@@ -40,3 +40,10 @@ SPVM supports MinGW v8.1.0+. Otherwise the tests prints warnings.
 A guide to building Windows applications with Strawberry Perl, spvmcc, and Visual Studio.
 
 [[Visual Studio]]
+
+## CDB
+
+Command line debugger for MSVC.
+
+[[CDB]]
+
