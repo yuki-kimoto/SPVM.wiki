@@ -1,3 +1,5 @@
+CDB is a command line debbuger for MSVC(Microsoft Visual C++).
+
 ## How to install CDB
 
 Download Windows SDK installer from the following site.
