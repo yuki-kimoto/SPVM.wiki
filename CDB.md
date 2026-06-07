@@ -28,9 +28,15 @@ Output result:
 export PATH="$PATH:/c/Program Files (x86)/Windows Kits/10/Debuggers/x64"
 ```
 
-## Run cdb for a program
+## Run cdb for a test program
 
 ```
-cdb perl -Mblib t/06_module/Fn.t
+# -lines: load source line info
+# -c: execute commands at startup
+# l+s: enable source mode
+# l+o: enable source line info
+# l+l: display line numbers
+# l+t: enable source code display
+make && cdb -lines -c "l+s;l+o;l+l;l+t;" perl -Mblib t/06_module/Fn.t
 ```
 
