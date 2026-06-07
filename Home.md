@@ -71,6 +71,8 @@ SPVM Wiki describes various things about the SPVM language.
 ## OS
 
 - [[Windows]]
+  - [[Visual Studio]]
+  - [[CDB]]
 - [[MSYS2]]
 - [[Environment]]
 
