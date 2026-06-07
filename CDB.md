@@ -40,3 +40,8 @@ export PATH="$PATH:/c/Program Files (x86)/Windows Kits/10/Debuggers/x64"
 make && cdb -lines -c "l+s;l+o;l+l;l+t;" perl -Mblib t/06_module/Fn.t
 ```
 
+## Add an alias for complex cdb command
+
+```
+alias cdb='cdb -lines -c "l+s;l+o;l+l;l+t;"'
+```
