@@ -1,4 +1,4 @@
-`clang-cl` is a `cl` compatible LLVM frontend.
+`clang-cl` is an LLVM-based compiler driver that provides `cl` compatible command-line options and generates binary formats fully compliant with the Windows ABI.
 
 ## Install clang-cl
 
