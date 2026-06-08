@@ -73,7 +73,8 @@ SPVM Wiki describes various things about the SPVM language.
 - [[Windows]]
   - [[Visual Studio]]
   - [[CDB]]
-- [[MSYS2]]
+  - [[clang-cl]]
+  - [[MSYS2]]
 - [[Environment]]
 
 ## GUI Applications
