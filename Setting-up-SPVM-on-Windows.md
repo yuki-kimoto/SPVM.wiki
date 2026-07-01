@@ -103,11 +103,18 @@ spvm -v
 spvmcc -v
 ```
 
-## Setting up CDB on Windows
+## Use CDB on Windows
+
+CDB is a CUI debugger for Visual Studio on Windows, equivalent to GDB for gcc on Linux. You can easily inspect stack traces and variable values when a segmentation fault occurs.
+
+
+At first, you set up CDB on Windows. After that, you can use `cdb` commands.
+
+[[Setting up CDB on Windows|CDB]]
 
 ## Use LLVM on Windows
 
-At first, you set up LLVM on Windows. After that, You can use `clang-cl` and `lld-link` commands.
+At first, you set up LLVM on Windows. After that, you can use `clang-cl` and `lld-link` commands.
 
 [[Setting up LLVM on Windows]]
 
