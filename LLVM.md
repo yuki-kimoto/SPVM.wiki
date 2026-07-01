@@ -1,4 +1,4 @@
-`clang-cl` is an LLVM-based compiler driver that provides `cl` compatible command-line options and generates binary formats fully compliant with the Windows ABI.
+`clang-cl` and `lld-link` is an LLVM-based compiler and linker that provides `cl` and `link` compatible command-line options and generates binary formats fully compliant with the Windows ABI.
 
 ## Install LLVM
 
@@ -6,8 +6,9 @@
 winget install LLVM.LLVM --accept-source-agreements --accept-package-agreements
 ```
 
-## Add clang-cl directory to PATH
+## Add LLVM directory to PATH
 
+Add LLVM directory to PATH environment variable to use `clang-cl` and `lld-link` commands.
 ```
 export PATH="$PATH:/c/Program Files/LLVM/bin"
 ```
