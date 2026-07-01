@@ -52,7 +52,7 @@ SPVM Wiki describes various things about the SPVM language.
   - [[Setting up SPVM on Windows]]
   - [[Visual Studio]]
   - [[CDB]]
-  - [clang‐cl](https://github.com/yuki-kimoto/SPVM/wiki/clang%E2%80%90cl)
+  - [[Setting up LLVM on Windows]]
   - [[MSYS2]]
 - [[Environment]]
 
