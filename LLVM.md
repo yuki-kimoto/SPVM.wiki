@@ -1,6 +1,6 @@
 `clang-cl` is an LLVM-based compiler driver that provides `cl` compatible command-line options and generates binary formats fully compliant with the Windows ABI.
 
-## Install clang-cl
+## Install LLVM
 
 ```
 winget install LLVM.LLVM --accept-source-agreements --accept-package-agreements
