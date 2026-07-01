@@ -32,3 +32,4 @@ SPVM supports MinGW v8.1.0+. Otherwise the tests prints warnings.
   at t/02_vm/lib/SPVM/TestCase/TypeConversion.spvm line 661
 [Warning]-1.#INF is not C11 compliant. -inf is correct. MinGW version is maybe lower than v8.1.0
   at t/02_vm/lib/SPVM/TestCase/TypeConversion.spvm line 672
+```
