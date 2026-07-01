@@ -102,3 +102,7 @@ spvm -v
 
 spvmcc -v
 ```
+
+## Setting up LLVM on Windows
+
+[[Setting up LLVM on Windows]]
