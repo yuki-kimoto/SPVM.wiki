@@ -1,4 +1,4 @@
-This guide explains how to set up SPVM using Git Bash, Strawberry Perl, MinGW, Visual Studio Build Tools with VCTools and libralies, and CDB. It also covers LLVM integration.
+This guide explains how to set up SPVM using Git Bash, Strawberry Perl, MinGW, Visual Studio Build Tools with VCTools, and CDB. It also covers LLVM integration.
 
 ## Install Git, Git Bash, Strawberry Perl, MinGW and Visual Studio Build Tools with VCTools.
 
