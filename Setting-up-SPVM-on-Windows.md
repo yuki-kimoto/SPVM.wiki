@@ -1,8 +1,10 @@
 This guide explains how to set up SPVM using Git Bash, Strawberry Perl, MinGW, Visual Studio Build Tools with VCTools and libralies, and CDB. It also covers LLVM integration.
 
-## Install Git and Git Bash
+## Install Git, Git Bash, Strawberry Perl, MinGW and Visual Studio Build Tools with VCTools.
 
-Install Git and Git Bash by running the following command in Windows PowerShell with administrator privileges.
+Install Git, Git Bash, Strawberry Perl and Visual Studio Build Tools with VCToolsby running the following command in Windows PowerShell with administrator privileges.
+
+MinGW comes bundled with Strawberry Perl and is installed in the same directory.
 
 ```
 # Update winget sources
@@ -11,13 +13,7 @@ winget source update
 # Install Git and Git Bash
 winget install --id Git.Git --exact --accept-source-agreements
 winget list --id Git.Git --exact
-```
 
-## Install Strawberry Perl and Visual Studio Build Tools with C/C++ headers and libraries.
-
-Run Git Bash as an administrator and install Strawberry Perl and Visual Studio Build Tools with VCTools using winget. MinGW comes bundled with Strawberry Perl and is installed in the same directory.
-
-```
 # Install Strawberry Perl
 winget install --id StrawberryPerl.StrawberryPerl --exact --accept-source-agreements
 winget list --id StrawberryPerl.StrawberryPerl --exact
