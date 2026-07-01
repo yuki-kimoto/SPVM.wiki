@@ -1,3 +1,7 @@
+## Setting up SPVM on Windows
+
+This guide explains how to set up SPVM using Git Bash, Strawberry Perl, Visual Studio Build Tools, and CDB. It also covers LLVM integration.
+
 ## MinGW
 
 ### printf, sprinf, etc
