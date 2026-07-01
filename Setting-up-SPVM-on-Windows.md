@@ -140,3 +140,11 @@ You can override the default `cl` and `link` with `clang-cl` and `lld-link` in M
 perl Makefile.PL --msvc --cc=clang-cl --ld=lld-link
 ```
 
+## FAQ
+
+How do I use perl on Git Bash, not StrawBerry one.
+
+```
+/bin/perl
+```
+
