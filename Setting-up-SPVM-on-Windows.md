@@ -103,6 +103,17 @@ spvm -v
 spvmcc -v
 ```
 
+## Setting up CDB on Windows
+
 ## Setting up LLVM on Windows
 
+This guide provides instructions for installing LLVM on Windows for users who want to use `clang-cl` and `lld-link`.
+
 [[Setting up LLVM on Windows]]
+
+You can override the default `cl` and `link` in Makefile.PL.
+
+```
+perl Makefile.PL --msvc --cc=clang-cl --ld=lld-link
+```
+
