@@ -112,6 +112,12 @@ At first, you set up CDB on Windows. After that, you can use `cdb` commands.
 
 [[Setting up CDB on Windows|CDB]]
 
+You need to add `--debug` option to Makefile.PL for `cdb` to see detailed information .
+
+```
+perl Makefile.PL --msvc --debug
+```
+
 ## Use LLVM on Windows
 
 At first, you set up LLVM on Windows. After that, you can use `clang-cl` and `lld-link` commands.
