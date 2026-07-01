@@ -42,6 +42,16 @@ SPVM Wiki describes various things about the SPVM language.
 - [[CI]]
 - [[Test]]
 
+## OS
+
+- [[Windows]]
+  - [[Setting up SPVM on Windows]]
+  - [[Visual Studio]]
+  - [[CDB]]
+  - [clang‐cl](https://github.com/yuki-kimoto/SPVM/wiki/clang%E2%80%90cl)
+  - [[MSYS2]]
+- [[Environment]]
+
 ## Destributing
 
 - [[make]]
@@ -67,16 +77,6 @@ SPVM Wiki describes various things about the SPVM language.
 ## Coding Conventions
 
 - [[Coding Conventions]]
-
-## OS
-
-- [[Windows]]
-  - [[Setting up SPVM on Windows]]
-  - [[Visual Studio]]
-  - [[CDB]]
-  - [clang‐cl](https://github.com/yuki-kimoto/SPVM/wiki/clang%E2%80%90cl)
-  - [[MSYS2]]
-- [[Environment]]
 
 ## GUI Applications
 
