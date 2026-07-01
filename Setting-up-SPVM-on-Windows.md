@@ -112,7 +112,7 @@ At first, you set up CDB on Windows. After that, you can use `cdb` commands.
 
 [[Setting up CDB on Windows|CDB]]
 
-You need to add `--debug` option to Makefile.PL for `cdb` to see detailed information .
+You need to add `--debug` option to Makefile.PL for `cdb` to see detailed debug information .
 
 ```
 perl Makefile.PL --msvc --debug
