@@ -4,6 +4,10 @@ SPVM Wiki describes various things about the SPVM language.
 
 - [[SPVM Tutorial|Tutorial]]
 
+## Setting up SPVM on Window
+
+- [[Setting up SPVM on Windows]]
+
 ## Repositories
 
 - [[Repositories]]
