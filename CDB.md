@@ -45,3 +45,19 @@ make && cdb -lines -c "l+s;l+o;l+l;l+t;" perl -Mblib t/06_module/Fn.t
 ```
 alias cdb='cdb -lines -c "l+s;l+o;l+l;l+t;"'
 ```
+
+## Running and Debugging with CDB
+
+```
+# 1. Run the program until it crashes
+g
+
+# 2. Display the stack backtrace to identify the failing code path
+k
+
+# 3. Switch to the frame where the fault occurred (e.g., frame 0)
+.frame 0
+
+# 4. Inspect variables in the current scope
+dv
+```
