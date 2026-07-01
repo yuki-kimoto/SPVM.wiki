@@ -80,7 +80,7 @@ source ~/.bashrc
 Check Perl version.
 
 ```
-perl -v
+perl -V
 ```
 
 Output Example:
@@ -93,6 +93,8 @@ Summary of my perl5 (revision 5 version 42 subversion 0) configuration:
     osvers=10.0.26100.4652
     archname=MSWin32-x64-multi-thread
     uname='Win32 strawberry-perl 5.42.0.1 # 05:37:25 Fri August 01 2025 x64'
+
+...
 ```
 
 Install SPVM.
