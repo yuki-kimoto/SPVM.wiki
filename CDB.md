@@ -11,7 +11,7 @@ Click the installer. Check only "Debugging Tools for Windows". Click "Install".
 ## Search cdb command
 
 ```
-$ find /c -name "cdb.exe" 2>/dev/null
+find /c -name "cdb.exe" 2>/dev/null
 ```
 
 Output result:
@@ -25,7 +25,11 @@ Output result:
 ## Add cdb directory to PATH
 
 ```
-export PATH="$PATH:/c/Program Files (x86)/Windows Kits/10/Debuggers/x64"
+echo 'export PATH="$PATH:/c/Program Files (x86)/Windows Kits/10/Debuggers/x64"' >> ~/.bashrc
+
+source ~/.bashrc
+
+
 ```
 
 ## Run cdb for a test program
