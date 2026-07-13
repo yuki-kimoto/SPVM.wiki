@@ -12,5 +12,9 @@ Add LLVM directory to PATH environment variable to use `clang-cl` and `lld-link`
 
 ```
 echo 'export PATH="$PATH:/c/Program Files/LLVM/bin"' >> ~/.bashrc
+
+source ~/.bashrc
+
+
 ```
 
