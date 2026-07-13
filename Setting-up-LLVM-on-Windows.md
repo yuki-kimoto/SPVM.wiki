@@ -9,7 +9,8 @@ winget install LLVM.LLVM --accept-source-agreements --accept-package-agreements
 ## Add LLVM directory to PATH
 
 Add LLVM directory to PATH environment variable to use `clang-cl` and `lld-link` commands.
+
 ```
-export PATH="$PATH:/c/Program Files/LLVM/bin"
+echo 'export PATH="$PATH:/c/Program Files/LLVM/bin"' >> ~/.bashrc
 ```
 
