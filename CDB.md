@@ -50,6 +50,14 @@ make && cdb -lines -c "l+s;l+o;l+l;l+t;" perl -Mblib t/06_module/Fn.t
 alias cdb='cdb -lines -c "l+s;l+o;l+l;l+t;"'
 ```
 
+Write it to `.bashrc`:
+
+```
+echo "alias cdb='cdb -lines -c \"l+s;l+o;l+l;l+t;\"'" >> ~/.bashrc
+
+source  ~/.bashrc
+```
+
 ## Running and Debugging with CDB
 
 ```
